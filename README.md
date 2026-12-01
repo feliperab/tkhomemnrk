@@ -1,10 +1,60 @@
 # Product Graph
 
-Track progress in the [project checklist](CHECKLIST.md).
+Product Graph discovers actions in signed-in web applications and exposes them to AI agents through MCP. Agents invoke supported actions through direct HTTP requests using the saved contracts.
 
-The [reviewer guide](REVIEW.md) explains how to reproduce the catalog and use your own account. The [FAQ](FAQ.md) covers design choices, evidence, and remaining work. To build the review ZIP, run `.venv/bin/python scripts/build_review.py`.
+[Reviewer walkthrough](REVIEW.md) · [Project checklist](CHECKLIST.md) · [Design FAQ](FAQ.md)
+
+## Verified in Brevo
+
+| Action | Execution path | Evidence |
+| --- | --- | --- |
+| List contact folders | Public API | [Recorded call](evidence/brevo-contact-list-coverage.json) |
+| Read campaign totals for a date range | Signed-in application request | [Recorded call](evidence/brevo-statistics-mcp.json) |
+| List sign-up forms | Signed-in application request | [Recorded call](evidence/brevo-signup-forms-mcp.json) |
+
+All three returned HTTP 200 through MCP. The last two had no equivalent in the archived OpenAPI specification. [Coverage decisions](data/brevo.feature-decisions.json)
+
+## How it works
+
+1. **Discover.** After sign-in, Stagehand drives Chromium. Python inventories pages, controls, and HTTP request shapes, and collects product documentation, OpenAPI, and sitemaps.
+2. **Compare.** Codex classifies candidate documentation and selects links from a bounded queue. The script compares the sources and links coverage decisions to their evidence in a rustworkx graph.
+3. **Publish.** The MCP server reads the SQLite snapshot, exposes evidence lookup, and validates tool arguments and responses against generated schemas. Execution makes no model calls.
+
+## Reproduce the archived Brevo discovery
+
+Build a local catalog from the included snapshot with Python 3.12. Once dependencies are installed, inspection requires no browser or credentials.
+
+```bash
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/alembic -x database=sqlite:///data/review.sqlite upgrade head
+.venv/bin/python -m product_graph.coverage data/brevo.json \
+  --output data/review.inventory.json --database sqlite:///data/review.sqlite
+```
+
+### MCP catalog
+
+Configure your MCP client to launch this command over stdio from the repository root.
+
+```bash
+.venv/bin/python -m product_graph.server --database sqlite:///data/review.sqlite
+```
+
+1. Call `catalog_search` with `{"site":"https://app.brevo.com","kind":"api_operation","query":"getFolders"}`.
+2. Pass the match's `id` and the same `site` to `catalog_evidence` to inspect its contract and source.
+
+[Inspect observed requests](REVIEW.md#rebuild-and-inspect-the-catalog) · [Execute tools with your account](REVIEW.md#execute-with-your-brevo-account)
+
+## Current coverage
+
+The Brevo snapshot contains **43 observed application pages**, **292 documented operations**, and **15 tool candidates** derived from observed reads with four service origins enabled.
+
+Replay of actions outside the public API covers supported reads. Generalized discovery of multi-step flows and replay of actions that modify data through the signed-in application remain open. [Coverage and limitations](REVIEW.md#coverage-and-limitations)
 
 ## Discovery
+
+<details>
+<summary>Browser setup, documentation decisions, and crawl recovery</summary>
 
 Run discovery from the repository with Python 3.12, Chromium, and Codex directing the documentation search. Pass the application's entry URL to the CLI.
 
@@ -26,9 +76,13 @@ The CLI uses a temporary profile by default. Pass `--profile .browser-profile` t
 
 Before inventorying the application, the CLI reports which sources it found and writes a report alongside the output. For `data/inventory.json`, the report is `data/inventory.sources.json`. It records the documentation pages consulted, the names and hashes of downloaded OpenAPI files, and the sitemap expansion results, including failures and pending URLs. Use `--sources-only` to collect these sources alone.
 
+### Resume application inventory
+
 Pass `--inventory-only --source-report data/inventory.sources.json` to inventory the application in a separate tab of the authenticated session while reusing sources from a previous run on the same origin. The inventory records HTTP error statuses and skips links from error pages. The first HTTP 429 stops the crawl and leaves the URL queued. After the rate limit expires, use `--resume-inventory data/inventory.json` with the same starting URL and an authenticated session. Resuming preserves processed pages, HTTP 429 history, and sources, and applies `--limit` to new pages.
 
 To repeat probes, add `--reprobe-page URL --probe-controls N` when resuming. Provide an exact URL already in the inventory and use the same account as the original run. Repeat `--reprobe-page` to prioritize multiple pages. Each visit counts toward `--limit`, and `--probe-controls` sets the total control budget. The report appends new observations, records attempts in `reprobes`, and lists queued attempts in `reprobe_pending`. An HTTP 429 on the document or a Fetch/XHR probe request saves the page observations and stops the queue. After the rate limit expires, resume the new report with `--probe-controls N`. The resumed run skips controls already processed in that sequence and keeps the rest queued if the budget runs out.
+
+### Resume feature documentation collection
 
 Use `--resume-feature-docs REPORT` to continue the queue for feature documentation sections already approved by Codex. Sign in first. `--feature-limit` caps new URL attempts in the current run. The script updates `--output` after every ten attempts and again at the end. Point it at the same report to resume from the latest saved progress on subsequent runs.
 
@@ -37,6 +91,8 @@ Add `--retry-feature-failures` when resuming to retry timeouts, RPC and browser 
 Use `--recheck-feature-page URL` with `--resume-feature-docs` to prioritize a URL with a recorded failure, including HTTP 404. Repeat the option to prioritize multiple URLs. The rules for approved sections still apply. If a page redirects to an archived document within its section, the report records both URLs and counts the requested URL as archived in the sitemap audit.
 
 Use `--feature-sitemap-report data/inventory.sources.json` when resuming to add sitemap URLs from approved feature documentation sections. A title containing an action verb, such as `how-to-delete-a-contact`, passes the filter only if the exact URL appears in a sitemap. Direct action segments such as `/delete` remain blocked. The crawler records added URLs in `feature_crawl.sitemap_seeds`.
+
+### Compare coverage
 
 For observed requests, `route_match` indicates a match on origin, method, and path. `path_match` records evidence for method and path. `unmatched` indicates that the compared references contain no match. `unknown` indicates that there were no comparable operations. At the exploration limits, the CLI records pending pages and missing sources.
 
@@ -55,28 +111,18 @@ To recompute coverage from a saved inventory and publish it to the catalog, run 
   --output data/brevo.json --database sqlite:///data/catalog.sqlite
 ```
 
+### Probe application controls
+
 Use `--probe-controls N` to test up to N controls per run. The crawler probes HTML expanders, buttons with `aria-expanded` and `aria-controls`, and ARIA tabs. An expander opens successfully when `aria-expanded` becomes `true` and the associated panel becomes visible. The crawler can detect tabs that render their panel after a click when the selected tab in the same group already points to a visible panel. It confirms a tab transition when the tested tab becomes selected and its panel appears.
 
 For native selects and date inputs, the crawler chooses another valid value when the control is in a search region or has a label that indicates a filter. For custom calendars, it looks for two date fields near an opener and tries to select two available dates from an accessible grid with ISO dates. Each probe reloads the page in a separate tab and compares requests before and after the interaction. The probe tab allows GET, HEAD, and OPTIONS and records how many other requests it blocked. To link a filter to a request, each old and new value must occupy the same query position, with the other parameters unchanged. The probe holds comparison values in memory. Query probe results through MCP with `kind: interaction`.
 
-## MCP catalog
+</details>
 
-Discovery also saves each crawl to SQLite. Configure your MCP client to launch `.venv/bin/python -m product_graph.server` from the repository over stdio. The `catalog_sites`, `catalog_search`, and `catalog_evidence` tools list sites, search the graph, and return linked source evidence.
+## Inspect evidence and publish tools
 
-### Reproduce the archived Brevo discovery
-
-With the project dependencies installed and `data/brevo.json` available, create a review database. The archived inventory embeds the specifications used to publish documented operations.
-
-```bash
-.venv/bin/alembic -x database=sqlite:///data/review.sqlite upgrade head
-.venv/bin/python -m product_graph.coverage data/brevo.json \
-  --output data/review.inventory.json --database sqlite:///data/review.sqlite
-.venv/bin/python -m product_graph.server --database sqlite:///data/review.sqlite
-```
-
-Use the last line as the MCP client command. Call `catalog_sites`, then call `catalog_search` with `{"site":"https://app.brevo.com","kind":"api_operation","query":"getFolders"}`. These queries use the local inventory. To execute actions, pass `--database sqlite:///data/review.sqlite` to the server commands below. Register your own account's API key with OpenBao for public reads and sign in with your own account in the local Chromium profile for private reads.
-
-### Inspect evidence and publish tools
+<details>
+<summary>MCP publication commands and examples</summary>
 
 To review a feature, search for the title with `kind: feature` in `catalog_search`, then pass its ID to `catalog_evidence`. The graph returns the source document, candidate controls, and possible official API matches.
 
@@ -87,6 +133,8 @@ To review an observed request, search for its path with `kind: http_exchange` an
 For requests captured during a probe, the evidence links the interaction and reports the tested control and probe status. `linked_to_filter_change` means the query contained the values changed by the filter. `first_seen_after_open` marks a request that appeared after the control opened successfully. `observed_during_probe` records other observations, including requests already seen in the baseline. The request status and blocked-request count are available separately.
 
 To inspect a discovered read contract, search with `kind: observed_action` by path or tool name. Pass its ID to `catalog_evidence` for the input schema, query parameter order, observed response schema and status, and authenticated session origin. The `derived_from` links point to the observed requests that support the contract. These queries use the local inventory and accept `--service-origin` with Chromium closed. To reproduce the Brevo example, add `--service-origin https://marketing-report-statistics.brevo.com` to the server command and search for `get_campaigns_statistics_d439f8a80867`. To publish the executable tool, include `--cdp` and provide an authenticated session.
+
+### Publish documented operations
 
 For public API operations, search with `kind: api_operation`. When the result shows `contract_available`, pass its ID to `catalog_evidence` for the input JSON Schema, response schemas by status and content type, serialization rules, and authentication requirements. The compiler uses the discovered OpenAPI 3.0, OpenAPI 3.1, or Swagger 2.0 specification. Operations that rely on external references or an unsupported schema dialect carry a `contract_error`.
 
@@ -111,6 +159,8 @@ The Brevo selectors `POST /companies/import`, `POST /crm/deals/import`, and `POS
 ```json
 {"request":{"body":{"media_type":"multipart/form-data","value":{"file":{"filename":"companies.csv","base64":"bmFtZQpBY21lCg==","content_type":"text/csv"},"mapping":{"link_entities":true}}}}}
 ```
+
+### Publish observed reads
 
 To publish direct reads, open a dedicated local Chromium profile with debugging enabled and sign into the application.
 
@@ -154,7 +204,12 @@ With the Brevo inventory loaded and an authenticated tab at `https://app.brevo.c
 
 To use a different database, pass the same URL to `alembic -x database=<url> upgrade head` and to `--database` in the discovery and server commands. The PostgreSQL migration uses JSONB for the inventory.
 
+</details>
+
 ## Credential vault
+
+<details>
+<summary>OpenBao setup and API key registration</summary>
 
 The local OpenBao server runs over HTTPS at `127.0.0.1:8200` and stores encrypted data in Raft. The installer verifies the SHA-256 checksum of the pinned release. Git ignores `.vault/`, which holds the executable, certificate, and data. The client validates the local certificate directly.
 
@@ -180,6 +235,13 @@ Initialize the vault once in a private terminal. Keep the unseal key and initial
 
 `check` uses only the registered HTTPS origin. It disables redirects and prints only the HTTP status. For shared OpenBao, pass `--address` before the subcommand, adding `--ca` for a private CA. `OpenBaoCredentials` receives the token in memory and accepts a workload identity token issued by OpenBao.
 
+</details>
+
 ## Verification
 
+<details>
+<summary>Test suite and browser integration requirements</summary>
+
 Run `.venv/bin/python -m pytest -ra` for the full suite. The integration test starts an HTTP server on an ephemeral port at `127.0.0.1` and uses Stagehand to control Chromium through CDP. It requires the `chromium` executable on `PATH` and permission to open local TCP sockets. If the test cannot start the server, it reports the cause and the suite exits with a nonzero status.
+
+</details>
