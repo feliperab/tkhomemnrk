@@ -1,0 +1,50 @@
+{
+  "site": "https://app.brevo.com",
+  "run_id": "a7c4fb218f3c7c8e527768ba3c2f31af751ae92d0358a6af292ec5d3b2a0ef08",
+  "feature_pages": 848,
+  "visited": 1184,
+  "pending": 0,
+  "errors": {
+    "OutsideFeatureSection": 35,
+    "DocumentHTTPError": 18,
+    "RPCError": 2
+  },
+  "widget": {
+    "node_id": "6eef7ce9e449f7afca0d0dfd1df4e88408b7bfb857903dd66625892e676a0e33",
+    "url": "https://help.brevo.com/hc/en-us/articles/5132108932626-Deactivate-hide-or-delete-your-chat-widget",
+    "http_status": 200,
+    "title": "Deactivate, hide, or delete your chat widget – Home",
+    "evidence_relations": [
+      "documented_in"
+    ]
+  },
+  "targeted_recheck": {
+    "run_id": "164a57bb75913444ad7cebc1c9db77541fb0440eed78e173ad971b91775f7571",
+    "transport": "MCP stdio",
+    "feature_pages": 848,
+    "sitemap_archived": 829,
+    "sitemap_archived_with_error": 0,
+    "visited": 1185,
+    "pending": 0,
+    "errors": {
+      "DocumentHTTPError": 20,
+      "OutsideFeatureSection": 9,
+      "RPCError": 3
+    },
+    "same_section_redirects": 21,
+    "verified_articles": [
+      {
+        "title": "Add an attachment to an email campaign – Home",
+        "node_id": "47a786f950552192c2ea0984bf65247e42467944e656535d1d00f6f3f14e7bc1",
+        "url": "https://help.brevo.com/hc/en-us/articles/11098615382802-Add-an-attachment-to-an-email-campaign",
+        "evidence_relation": "documented_in"
+      },
+      {
+        "title": "Use UTM parameters to track your Brevo email traffic – Home",
+        "node_id": "f5b6ddb7f6aa0902bf60032e7458046b9996a6f6959a86b27a412ea5ed3a9321",
+        "url": "https://help.brevo.com/hc/en-us/articles/209580405-Use-UTM-parameters-to-track-your-Brevo-email-traffic",
+        "evidence_relation": "documented_in"
+      }
+    ]
+  }
+}

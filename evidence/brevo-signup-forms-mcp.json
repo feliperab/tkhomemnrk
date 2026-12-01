@@ -1,0 +1,35 @@
+{
+  "feature": "List sign-up forms",
+  "observed_ui": {
+    "page": "https://app.brevo.com/contact/forms-app/subscription",
+    "query_keys": [
+      "type",
+      "limit",
+      "offset"
+    ],
+    "http_status": 200,
+    "signup_text_visible": true,
+    "evaluation_org_visible": false
+  },
+  "replay": {
+    "method": "GET",
+    "route": "https://forms-api.brevo.com/forms-api/forms",
+    "tool": "get_forms_api_forms_2c78391fb911",
+    "transport": "stdio",
+    "arguments": {
+      "query": {
+        "type": "subscription",
+        "limit": "10",
+        "offset": "0"
+      }
+    },
+    "published_with_forms_service_origin": true,
+    "http_status": 200,
+    "response_fields": [
+      "forms",
+      "totalRecords"
+    ],
+    "existing_tabs_preserved": true,
+    "ui_navigation_during_mcp_call": false
+  }
+}

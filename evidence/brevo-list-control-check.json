@@ -1,0 +1,46 @@
+{
+  "account": "Brevo evaluator account, signed in through Chromium",
+  "probe": "DOM inspection in separate tabs with GET, HEAD and OPTIONS allowed",
+  "pages": [
+    {
+      "path": "/contact/list-listing",
+      "document_status": 200,
+      "column_headers": 0,
+      "aria_sort_elements": 0,
+      "aria_tabs": 0,
+      "eligible_controls": 0,
+      "blocked_requests": 1
+    },
+    {
+      "path": "/campaigns/listing",
+      "document_status": 200,
+      "column_headers": 0,
+      "aria_sort_elements": 0,
+      "aria_tabs": 0,
+      "eligible_controls": 0,
+      "blocked_requests": 18,
+      "third_party_http_errors_observed": [403]
+    }
+  ],
+  "prior_navigation": "An earlier navigation to /campaigns/listing failed. A later attempt reached the requested document.",
+  "disclosure_probe": {
+    "session": "Existing signed-in Chromium session",
+    "settle_seconds": 2,
+    "candidate_budget_per_page": 5,
+    "pages": [
+      {
+        "path": "/contact/list-listing",
+        "status": "observed",
+        "eligible_controls": 0,
+        "interactions": 0
+      },
+      {
+        "path": "/campaigns/listing",
+        "status": "observed",
+        "eligible_controls": 0,
+        "interactions": 0
+      }
+    ]
+  },
+  "sorting_parity": "unverified"
+}

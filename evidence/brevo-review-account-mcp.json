@@ -1,0 +1,63 @@
+{
+  "environment": "extracted reviewer archive, separate virtual environment and freshly migrated SQLite database",
+  "account": "separate Brevo evaluator account, signed in through Chromium",
+  "transport": "MCP stdio",
+  "public_action": {
+    "tool": "api_getFolders",
+    "method": "GET",
+    "url": "https://api.brevo.com/v3/contacts/folders",
+    "query": {
+      "limit": 1
+    },
+    "status": 200,
+    "response_schema_validated": true,
+    "response_keys": [
+      "count",
+      "folders"
+    ],
+    "folder_count": 1,
+    "credential_access": "temporary read-only OpenBao token scoped to the account credential",
+    "initial_status": 401,
+    "resolution": "Authorized the single source IP identified by Brevo in the evaluator account settings."
+  },
+  "private_action": {
+    "tool": "get_campaigns_statistics_d439f8a80867",
+    "arguments_from": "evidence/brevo-statistics-mcp.json",
+    "method": "GET",
+    "status": 200,
+    "response_schema_validated": true,
+    "response_keys": [
+      "data",
+      "source",
+      "total"
+    ],
+    "aggregate_fields": 26,
+    "campaign_rows": 0
+  },
+  "private_contact_folders_action": {
+    "tool": "get_lists_get_folders_e6a73f95cfeb",
+    "method": "GET",
+    "url": "https://contacts-api-v2.brevo.com/lists/get-folders",
+    "status": 200,
+    "response_schema_validated": true,
+    "response_keys": [
+      "folders_data",
+      "total_dynamic_list_count",
+      "total_list_count"
+    ],
+    "folder_count": 1,
+    "environment": "workspace MCP server using the reviewer SQLite database"
+  },
+  "crm_organization_info_check": {
+    "method": "GET",
+    "status": 200,
+    "schema_difference": {
+      "path": ["accountSettings", "componentGroupOrder"],
+      "archived_type": "array",
+      "evaluator_account_type": "null"
+    },
+    "credential_field_detected": true,
+    "published_by_mcp": false,
+    "exclusion_reason": "credential_field_in_observed_response"
+  }
+}

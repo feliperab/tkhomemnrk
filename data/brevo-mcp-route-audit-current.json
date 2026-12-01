@@ -1,0 +1,3934 @@
+{
+  "site": "https://app.brevo.com",
+  "service_origins": [
+    "https://contacts-api-v2.brevo.com",
+    "https://crm-backend-api.brevo.com",
+    "https://forms-api.brevo.com",
+    "https://marketing-report-statistics.brevo.com"
+  ],
+  "routes": [
+    {
+      "method": "GET",
+      "url": "https://account-management-backend.brevo.com/api/settings",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/automation/automations"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://agent-insight.brevo.com/api/agent/chats",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://agent-insight.brevo.com/api/agent/organization",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://analytics-api.brevo.com/settings",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/ecommerce"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://analytics-api.brevo.com/store/detection",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/ecommerce"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://analytics-api.brevo.com/v1/ecommerce-onboarding",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/ecommerce"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://app-store-backend.brevo.com/apps",
+      "observations": {
+        "incomplete_query_shape": 1,
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/ecommerce"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://app-store-backend.brevo.com/categories",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/ecommerce"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": [
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/categories",
+            "matched_terms": [
+              "category"
+            ],
+            "document_field": "title",
+            "document_text": "categories",
+            "candidate_text": "categories",
+            "exact_terms": true,
+            "score": 4.078
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://app.brevo.com/undefined/",
+      "observations": {
+        "missing_json_response_schema": 2,
+        "no_successful_response": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://automation-engine-http-public.brevo.com/processing-details",
+      "observations": {
+        "service_origin_not_enabled": 2
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/automation/automations"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://billing.brevo.com/billing/api/organization/currency",
+      "observations": {
+        "no_successful_response": 1,
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/crm/deals"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://bzrcdn.openai.com/pixel-config/v1/{value}",
+      "observations": {
+        "path_requires_reconstruction": 16
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/",
+        "https://app.brevo.com/analytics",
+        "https://app.brevo.com/automation/automations",
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing ",
+        "https://app.brevo.com/contact/forms-app/subscription",
+        "https://app.brevo.com/contact/landing-pages",
+        "https://app.brevo.com/contact/list",
+        "https://app.brevo.com/contact/list-listing",
+        "https://app.brevo.com/contact/segment",
+        "https://app.brevo.com/conversions/listing",
+        "https://app.brevo.com/crm/deals",
+        "https://app.brevo.com/loyalty",
+        "https://app.brevo.com/meetings/offer/all",
+        "https://app.brevo.com/phone/dashboard"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://campaign-common-api.brevo.com/feature-toggle/unleash",
+      "observations": {
+        "incomplete_query_shape": 2,
+        "service_origin_not_enabled": 2
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing "
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://campaign-common-api.brevo.com/getTotalUsersConfig",
+      "observations": {
+        "incomplete_query_shape": 2,
+        "service_origin_not_enabled": 2
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing "
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": [
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/organization/user/{email}/permissions",
+            "matched_terms": [
+              "get",
+              "user"
+            ],
+            "document_field": "title",
+            "document_text": "getTotalUsersConfig",
+            "candidate_text": "getUserPermission",
+            "exact_terms": false,
+            "score": 2.222
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://campaign-common-api.brevo.com/v2/FeatureToggle",
+      "observations": {
+        "incomplete_query_shape": 2,
+        "service_origin_not_enabled": 2
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://cdp-analytics-api.brevo.com/account",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/analytics"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": [
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/account",
+            "matched_terms": [
+              "account"
+            ],
+            "document_field": "title",
+            "document_text": "account",
+            "candidate_text": "account",
+            "exact_terms": true,
+            "score": 2.534
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://contact-service-api.brevo.com/v1/consent-groups/status",
+      "observations": {
+        "service_origin_not_enabled": 3
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/contact/list",
+        "https://app.brevo.com/contact/list-listing",
+        "https://app.brevo.com/contact/segment"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": [
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/contacts/consent-groups",
+            "matched_terms": [
+              "consent",
+              "group"
+            ],
+            "document_field": "heading",
+            "document_text": "consent-groups status",
+            "candidate_text": "consent-groups",
+            "exact_terms": false,
+            "score": 4.254
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/contacts/consent-groups/{id}",
+            "matched_terms": [
+              "consent",
+              "group"
+            ],
+            "document_field": "heading",
+            "document_text": "consent-groups status",
+            "candidate_text": "getConsentGroup",
+            "exact_terms": false,
+            "score": 3.545
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://contacts-api-v2.brevo.com/feature-toggle",
+      "observations": {
+        "eligible": 3,
+        "incomplete_query_shape": 2
+      },
+      "candidate_tools": [
+        "get_feature_toggle_56a9611f5829"
+      ],
+      "observed_on": [
+        "https://app.brevo.com/contact/list",
+        "https://app.brevo.com/contact/list-listing",
+        "https://app.brevo.com/contact/segment"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://contacts-api-v2.brevo.com/lists/get-folders",
+      "observations": {
+        "eligible": 1
+      },
+      "candidate_tools": [
+        "get_lists_get_folders_e6a73f95cfeb"
+      ],
+      "observed_on": [
+        "https://app.brevo.com/contact/list-listing"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": [
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/contacts/folders",
+            "matched_terms": [
+              "folder",
+              "get"
+            ],
+            "document_field": "title",
+            "document_text": "get-folders",
+            "candidate_text": "getFolders",
+            "exact_terms": true,
+            "score": 4.382
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/contacts/folders/{folderId}",
+            "matched_terms": [
+              "folder",
+              "get"
+            ],
+            "document_field": "title",
+            "document_text": "get-folders",
+            "candidate_text": "getFolder",
+            "exact_terms": true,
+            "score": 4.382
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/contacts/folders/{folderId}/lists",
+            "matched_terms": [
+              "folder",
+              "get",
+              "list"
+            ],
+            "document_field": "heading",
+            "document_text": "lists get-folders",
+            "candidate_text": "getFolderLists",
+            "exact_terms": true,
+            "score": 4.609
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/contacts/lists",
+            "matched_terms": [
+              "get",
+              "list"
+            ],
+            "document_field": "heading",
+            "document_text": "lists get-folders",
+            "candidate_text": "getLists",
+            "exact_terms": false,
+            "score": 1.479
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/contacts/lists/{listId}",
+            "matched_terms": [
+              "get",
+              "list"
+            ],
+            "document_field": "heading",
+            "document_text": "lists get-folders",
+            "candidate_text": "getList",
+            "exact_terms": false,
+            "score": 1.479
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://contacts-api-v2.brevo.com/lists/get-lists",
+      "observations": {
+        "incomplete_query_shape": 1,
+        "eligible": 1
+      },
+      "candidate_tools": [
+        "get_lists_get_lists_68c9209d0c40"
+      ],
+      "observed_on": [
+        "https://app.brevo.com/contact/list-listing"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": [
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/contacts/lists",
+            "matched_terms": [
+              "get",
+              "list"
+            ],
+            "document_field": "title",
+            "document_text": "get-lists",
+            "candidate_text": "getLists",
+            "exact_terms": true,
+            "score": 2.465
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/contacts/lists/{listId}",
+            "matched_terms": [
+              "get",
+              "list"
+            ],
+            "document_field": "title",
+            "document_text": "get-lists",
+            "candidate_text": "getList",
+            "exact_terms": true,
+            "score": 2.465
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/loyalty/config/programs",
+            "matched_terms": [
+              "get",
+              "list"
+            ],
+            "document_field": "title",
+            "document_text": "get-lists",
+            "candidate_text": "getLPList",
+            "exact_terms": false,
+            "score": 1.972
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/contacts/folders/{folderId}/lists",
+            "matched_terms": [
+              "get",
+              "list"
+            ],
+            "document_field": "title",
+            "document_text": "get-lists",
+            "candidate_text": "getFolderLists",
+            "exact_terms": false,
+            "score": 1.972
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/contacts/lists/{listId}/contacts",
+            "matched_terms": [
+              "get",
+              "list"
+            ],
+            "document_field": "title",
+            "document_text": "get-lists",
+            "candidate_text": "getContactsFromList",
+            "exact_terms": false,
+            "score": 1.972
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://contacts-api-v2.brevo.com/v3/app/objects/contact/attributes",
+      "observations": {
+        "eligible": 1
+      },
+      "candidate_tools": [
+        "get_v3_app_objects_contact_attributes_34e1406261af"
+      ],
+      "observed_on": [
+        "https://app.brevo.com/contact/list"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": [
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/contacts/attributes",
+            "matched_terms": [
+              "attribute"
+            ],
+            "document_field": "title",
+            "document_text": "attributes",
+            "candidate_text": "attributes",
+            "exact_terms": true,
+            "score": 3.681
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://contacts-api.brevo.com/contact/backend/contacts/lists_and_segments",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/contact/list"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": [
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/contacts/segments",
+            "matched_terms": [
+              "contact",
+              "segment"
+            ],
+            "document_field": "heading",
+            "document_text": "contact contacts lists_and_segments",
+            "candidate_text": "contacts segments",
+            "exact_terms": false,
+            "score": 4.194
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/contacts/lists/{listId}/contacts",
+            "matched_terms": [
+              "contact",
+              "list"
+            ],
+            "document_field": "heading",
+            "document_text": "contact contacts lists_and_segments",
+            "candidate_text": "contacts lists contacts",
+            "exact_terms": false,
+            "score": 2.395
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/contacts/lists",
+            "matched_terms": [
+              "contact",
+              "list"
+            ],
+            "document_field": "heading",
+            "document_text": "contact contacts lists_and_segments",
+            "candidate_text": "contacts lists",
+            "exact_terms": false,
+            "score": 2.395
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/contacts/folders/{folderId}/lists",
+            "matched_terms": [
+              "contact",
+              "list"
+            ],
+            "document_field": "heading",
+            "document_text": "contact contacts lists_and_segments",
+            "candidate_text": "contacts folders lists",
+            "exact_terms": false,
+            "score": 1.996
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://contacts-api.brevo.com/contact/backend/segment/properties",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/contact/list"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": [
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/contacts/segments",
+            "matched_terms": [
+              "contact",
+              "segment"
+            ],
+            "document_field": "heading",
+            "document_text": "contact segment properties",
+            "candidate_text": "contacts segments",
+            "exact_terms": false,
+            "score": 4.194
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://contacts-api.brevo.com/contact/backend/settings",
+      "observations": {
+        "service_origin_not_enabled": 2
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/contact/list",
+        "https://app.brevo.com/contact/list-listing"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://contacts-api.brevo.com/contact/backend/settings/get-attributes",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/contact/list"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": [
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/contacts/attributes",
+            "matched_terms": [
+              "attribute",
+              "get"
+            ],
+            "document_field": "title",
+            "document_text": "get-attributes",
+            "candidate_text": "getAttributes",
+            "exact_terms": true,
+            "score": 4.382
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/crm/attributes/deals",
+            "matched_terms": [
+              "attribute",
+              "get"
+            ],
+            "document_field": "title",
+            "document_text": "get-attributes",
+            "candidate_text": "Get deal attributes",
+            "exact_terms": false,
+            "score": 3.506
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/crm/attributes/companies",
+            "matched_terms": [
+              "attribute",
+              "get"
+            ],
+            "document_field": "title",
+            "document_text": "get-attributes",
+            "candidate_text": "Get company attributes",
+            "exact_terms": false,
+            "score": 3.506
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/contacts",
+            "matched_terms": [
+              "contact",
+              "get"
+            ],
+            "document_field": "heading",
+            "document_text": "contact settings get-attributes",
+            "candidate_text": "getContacts",
+            "exact_terms": false,
+            "score": 1.465
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/contacts/lists/{listId}/contacts",
+            "matched_terms": [
+              "contact",
+              "get"
+            ],
+            "document_field": "heading",
+            "document_text": "contact settings get-attributes",
+            "candidate_text": "getContactsFromList",
+            "exact_terms": false,
+            "score": 1.256
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://contacts-api.brevo.com/contact/backend/settings/segment",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/contact/segment"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": [
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/contacts/segments",
+            "matched_terms": [
+              "segment"
+            ],
+            "document_field": "title",
+            "document_text": "segment",
+            "candidate_text": "segments",
+            "exact_terms": true,
+            "score": 4.762
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://conversations-app.brevo.com/feApi/liveUpdatesToken",
+      "observations": {
+        "service_origin_not_enabled": 20
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/",
+        "https://app.brevo.com/analytics",
+        "https://app.brevo.com/automation/automations",
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing ",
+        "https://app.brevo.com/contact/forms-app/subscription",
+        "https://app.brevo.com/contact/landing-pages",
+        "https://app.brevo.com/contact/list",
+        "https://app.brevo.com/contact/list-listing",
+        "https://app.brevo.com/contact/segment",
+        "https://app.brevo.com/conversions/listing",
+        "https://app.brevo.com/crm/deals",
+        "https://app.brevo.com/ecommerce",
+        "https://app.brevo.com/loyalty",
+        "https://app.brevo.com/marketing-reports/statistics",
+        "https://app.brevo.com/meetings/offer/all",
+        "https://app.brevo.com/objects",
+        "https://app.brevo.com/phone/dashboard"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://conversions-backend.brevo.com/conversions-goals/config",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/conversions/listing"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://crm-backend-api.brevo.com/crm/backend/accounts",
+      "observations": {
+        "eligible": 1
+      },
+      "candidate_tools": [
+        "get_crm_backend_accounts_7b242d39d0c2"
+      ],
+      "observed_on": [
+        "https://app.brevo.com/crm/deals"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": [
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/account",
+            "matched_terms": [
+              "account"
+            ],
+            "document_field": "title",
+            "document_text": "accounts",
+            "candidate_text": "account",
+            "exact_terms": true,
+            "score": 2.534
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://crm-backend-api.brevo.com/crm/backend/contact-attributes",
+      "observations": {
+        "eligible": 1
+      },
+      "candidate_tools": [
+        "get_crm_backend_contact_attributes_c22edce3164e"
+      ],
+      "observed_on": [
+        "https://app.brevo.com/crm/deals"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": [
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/contacts/attributes",
+            "matched_terms": [
+              "attribute",
+              "contact"
+            ],
+            "document_field": "title",
+            "document_text": "contact-attributes",
+            "candidate_text": "contacts attributes",
+            "exact_terms": true,
+            "score": 5.909
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/crm/attributes/deals",
+            "matched_terms": [
+              "attribute",
+              "crm"
+            ],
+            "document_field": "heading",
+            "document_text": "crm contact-attributes",
+            "candidate_text": "crm attributes deals",
+            "exact_terms": false,
+            "score": 3.107
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/crm/attributes/companies",
+            "matched_terms": [
+              "attribute",
+              "crm"
+            ],
+            "document_field": "heading",
+            "document_text": "crm contact-attributes",
+            "candidate_text": "crm attributes companies",
+            "exact_terms": false,
+            "score": 3.107
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://crm-backend-api.brevo.com/crm/backend/object-config/attribute-group-view",
+      "observations": {
+        "incomplete_query_shape": 1,
+        "eligible": 1
+      },
+      "candidate_tools": [
+        "get_crm_backend_object_config_attribute_gr_3c95ecc35bd6"
+      ],
+      "observed_on": [
+        "https://app.brevo.com/crm/deals"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://crm-backend-api.brevo.com/crm/backend/organization-info",
+      "observations": {
+        "credential_field_in_observed_response": 2,
+        "no_successful_response": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/crm/deals"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://crm-backend-api.brevo.com/crm/backend/organization/config",
+      "observations": {
+        "eligible": 2
+      },
+      "candidate_tools": [
+        "get_crm_backend_organization_config_2301bdb4edfb"
+      ],
+      "observed_on": [
+        "https://app.brevo.com/crm/deals"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://crm-backend-api.brevo.com/crm/backend/pipeline/pipeline-template",
+      "observations": {
+        "no_successful_response": 1,
+        "eligible": 1
+      },
+      "candidate_tools": [
+        "get_crm_backend_pipeline_pipeline_template_7e4fba756c21"
+      ],
+      "observed_on": [
+        "https://app.brevo.com/crm/deals"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": [
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/crm/pipeline/details",
+            "matched_terms": [
+              "crm",
+              "pipeline"
+            ],
+            "document_field": "heading",
+            "document_text": "crm pipeline pipeline-template",
+            "candidate_text": "crm pipeline details",
+            "exact_terms": false,
+            "score": 3.107
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/crm/pipeline/details/all",
+            "matched_terms": [
+              "crm",
+              "pipeline"
+            ],
+            "document_field": "heading",
+            "document_text": "crm pipeline pipeline-template",
+            "candidate_text": "crm pipeline details all",
+            "exact_terms": false,
+            "score": 2.663
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://crm-backend-api.brevo.com/crm/backend/plan-manager-info",
+      "observations": {
+        "eligible": 2
+      },
+      "candidate_tools": [
+        "get_crm_backend_plan_manager_info_91eb2fd82e69"
+      ],
+      "observed_on": [
+        "https://app.brevo.com/contact/list",
+        "https://app.brevo.com/crm/deals"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://crm-backend-api.brevo.com/crm/backend/tasktypes",
+      "observations": {
+        "eligible": 2
+      },
+      "candidate_tools": [
+        "get_crm_backend_tasktypes_5e2a9ed8cfe8"
+      ],
+      "observed_on": [
+        "https://app.brevo.com/",
+        "https://app.brevo.com/crm/deals"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": [
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/crm/tasktypes",
+            "matched_terms": [
+              "tasktype"
+            ],
+            "document_field": "title",
+            "document_text": "tasktypes",
+            "candidate_text": "tasktypes",
+            "exact_terms": true,
+            "score": 4.762
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://dcinfos-cache.abtasty.com/v1/geoip",
+      "observations": {
+        "service_origin_not_enabled": 3
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/",
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/contact/landing-pages"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://dcinfos-cache.abtasty.com/v1/ua-parser",
+      "observations": {
+        "service_origin_not_enabled": 3
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/",
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/contact/landing-pages"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://edge.fullstory.com/s/settings/{value}/v1/web",
+      "observations": {
+        "path_requires_reconstruction": 3
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/meetings/offer/all",
+        "https://app.brevo.com/objects",
+        "https://app.brevo.com/phone/dashboard"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://email-campaigns-backend.brevo.com/email-campaign/api/campaigns",
+      "observations": {
+        "incomplete_query_shape": 4,
+        "service_origin_not_enabled": 4
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing "
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": [
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/emailCampaigns",
+            "matched_terms": [
+              "campaign",
+              "email"
+            ],
+            "document_field": "heading",
+            "document_text": "email-campaign campaigns",
+            "candidate_text": "emailCampaigns",
+            "exact_terms": true,
+            "score": 3.254
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/emailCampaigns/{campaignId}",
+            "matched_terms": [
+              "campaign",
+              "email"
+            ],
+            "document_field": "heading",
+            "document_text": "email-campaign campaigns",
+            "candidate_text": "getEmailCampaign",
+            "exact_terms": false,
+            "score": 2.603
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/emailCampaigns/{campaignId}/sharedUrl",
+            "matched_terms": [
+              "campaign",
+              "email"
+            ],
+            "document_field": "heading",
+            "document_text": "email-campaign campaigns",
+            "candidate_text": "emailCampaigns sharedUrl",
+            "exact_terms": false,
+            "score": 2.169
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://email-campaigns-backend.brevo.com/email-campaign/api/config",
+      "observations": {
+        "service_origin_not_enabled": 2
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing "
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": [
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/whatsappCampaigns/config",
+            "matched_terms": [
+              "campaign",
+              "config"
+            ],
+            "document_field": "heading",
+            "document_text": "email-campaign config",
+            "candidate_text": "whatsappCampaigns config",
+            "exact_terms": false,
+            "score": 2.815
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/emailCampaigns",
+            "matched_terms": [
+              "campaign",
+              "email"
+            ],
+            "document_field": "heading",
+            "document_text": "email-campaign config",
+            "candidate_text": "emailCampaigns",
+            "exact_terms": false,
+            "score": 2.603
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/emailCampaigns/{campaignId}",
+            "matched_terms": [
+              "campaign",
+              "email"
+            ],
+            "document_field": "heading",
+            "document_text": "email-campaign config",
+            "candidate_text": "getEmailCampaign",
+            "exact_terms": false,
+            "score": 2.169
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/emailCampaigns/{campaignId}/sharedUrl",
+            "matched_terms": [
+              "campaign",
+              "email"
+            ],
+            "document_field": "heading",
+            "document_text": "email-campaign config",
+            "candidate_text": "emailCampaigns sharedUrl",
+            "exact_terms": false,
+            "score": 1.859
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://events-management-http.brevo.com/categories",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/contact/list"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": [
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/categories",
+            "matched_terms": [
+              "category"
+            ],
+            "document_field": "title",
+            "document_text": "categories",
+            "candidate_text": "categories",
+            "exact_terms": true,
+            "score": 4.078
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://find.userpilot.io/v1/lookups/NX-09777cbb",
+      "observations": {
+        "service_origin_not_enabled": 20
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/",
+        "https://app.brevo.com/analytics",
+        "https://app.brevo.com/automation/automations",
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing ",
+        "https://app.brevo.com/contact/forms-app/subscription",
+        "https://app.brevo.com/contact/landing-pages",
+        "https://app.brevo.com/contact/list",
+        "https://app.brevo.com/contact/list-listing",
+        "https://app.brevo.com/contact/segment",
+        "https://app.brevo.com/conversions/listing",
+        "https://app.brevo.com/crm/deals",
+        "https://app.brevo.com/ecommerce",
+        "https://app.brevo.com/loyalty",
+        "https://app.brevo.com/marketing-reports/statistics",
+        "https://app.brevo.com/meetings/offer/all",
+        "https://app.brevo.com/objects",
+        "https://app.brevo.com/phone/dashboard"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://find.userpilot.io/v1/lookups/NX-09777cbb/version",
+      "observations": {
+        "service_origin_not_enabled": 20
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/",
+        "https://app.brevo.com/analytics",
+        "https://app.brevo.com/automation/automations",
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing ",
+        "https://app.brevo.com/contact/forms-app/subscription",
+        "https://app.brevo.com/contact/landing-pages",
+        "https://app.brevo.com/contact/list",
+        "https://app.brevo.com/contact/list-listing",
+        "https://app.brevo.com/contact/segment",
+        "https://app.brevo.com/conversions/listing",
+        "https://app.brevo.com/crm/deals",
+        "https://app.brevo.com/ecommerce",
+        "https://app.brevo.com/loyalty",
+        "https://app.brevo.com/marketing-reports/statistics",
+        "https://app.brevo.com/meetings/offer/all",
+        "https://app.brevo.com/objects",
+        "https://app.brevo.com/phone/dashboard"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://folder-engine.brevo.com/folders/layers",
+      "observations": {
+        "missing_json_response_schema": 2
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing "
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://forms-api.brevo.com/forms-api/account",
+      "observations": {
+        "credential_field_in_observed_response": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/contact/forms-app/subscription"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": [
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/account",
+            "matched_terms": [
+              "account"
+            ],
+            "document_field": "title",
+            "document_text": "account",
+            "candidate_text": "account",
+            "exact_terms": true,
+            "score": 2.534
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://forms-api.brevo.com/forms-api/forms",
+      "observations": {
+        "eligible": 1
+      },
+      "candidate_tools": [
+        "get_forms_api_forms_2c78391fb911"
+      ],
+      "observed_on": [
+        "https://app.brevo.com/contact/forms-app/subscription"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://get.brevo.com/pr/grc/pk_z9jboYytP0N5B7cMeEtQDnTnhLgsbw5s",
+      "observations": {
+        "missing_json_response_schema": 16
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/",
+        "https://app.brevo.com/analytics",
+        "https://app.brevo.com/automation/automations",
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing ",
+        "https://app.brevo.com/contact/forms-app/subscription",
+        "https://app.brevo.com/contact/landing-pages",
+        "https://app.brevo.com/contact/list",
+        "https://app.brevo.com/contact/list-listing",
+        "https://app.brevo.com/contact/segment",
+        "https://app.brevo.com/conversions/listing",
+        "https://app.brevo.com/crm/deals",
+        "https://app.brevo.com/loyalty",
+        "https://app.brevo.com/meetings/offer/all",
+        "https://app.brevo.com/phone/dashboard"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://grsm.io/pr/grc/pk_z9jboYytP0N5B7cMeEtQDnTnhLgsbw5s",
+      "observations": {
+        "missing_json_response_schema": 16
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/",
+        "https://app.brevo.com/analytics",
+        "https://app.brevo.com/automation/automations",
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing ",
+        "https://app.brevo.com/contact/forms-app/subscription",
+        "https://app.brevo.com/contact/landing-pages",
+        "https://app.brevo.com/contact/list",
+        "https://app.brevo.com/contact/list-listing",
+        "https://app.brevo.com/contact/segment",
+        "https://app.brevo.com/conversions/listing",
+        "https://app.brevo.com/crm/deals",
+        "https://app.brevo.com/loyalty",
+        "https://app.brevo.com/meetings/offer/all",
+        "https://app.brevo.com/phone/dashboard"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://in-automate.brevo.com/p",
+      "observations": {
+        "no_successful_response": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/billing/account/plans/subscriptions"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://ip-management-api.brevo.com/api/domain/list",
+      "observations": {
+        "incomplete_query_shape": 1,
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": [
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/senders/domains",
+            "matched_terms": [
+              "domain"
+            ],
+            "document_field": "title",
+            "document_text": "domain",
+            "candidate_text": "domains",
+            "exact_terms": true,
+            "score": 3.681
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://landing-pages-api.brevo.com/landing-pages/account",
+      "observations": {
+        "no_successful_response": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/contact/landing-pages"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": [
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/account",
+            "matched_terms": [
+              "account"
+            ],
+            "document_field": "title",
+            "document_text": "account",
+            "candidate_text": "account",
+            "exact_terms": true,
+            "score": 2.534
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://loyalty-api.brevo.com/loyalty/get-user-permissions",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/loyalty"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": [
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/organization/user/{email}/permissions",
+            "matched_terms": [
+              "get",
+              "permission",
+              "user"
+            ],
+            "document_field": "title",
+            "document_text": "get-user-permissions",
+            "candidate_text": "getUserPermission",
+            "exact_terms": true,
+            "score": 7.966
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/corporate/user/{email}/permissions",
+            "matched_terms": [
+              "get",
+              "permission",
+              "user"
+            ],
+            "document_field": "title",
+            "document_text": "get-user-permissions",
+            "candidate_text": "getCorporateUserPermission",
+            "exact_terms": false,
+            "score": 6.828
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/organization/invited/users",
+            "matched_terms": [
+              "get",
+              "user"
+            ],
+            "document_field": "title",
+            "document_text": "get-user-permissions",
+            "candidate_text": "getInvitedUsersList",
+            "exact_terms": false,
+            "score": 2.222
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/organization/activities",
+            "matched_terms": [
+              "get",
+              "user"
+            ],
+            "document_field": "title",
+            "document_text": "get-user-permissions",
+            "candidate_text": "Get user activity logs",
+            "exact_terms": false,
+            "score": 2.222
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://loyalty-api.brevo.com/loyalty/programs",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/loyalty"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": [
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/loyalty/config/programs",
+            "matched_terms": [
+              "program"
+            ],
+            "document_field": "title",
+            "document_text": "programs",
+            "candidate_text": "programs",
+            "exact_terms": true,
+            "score": 2.295
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/loyalty/tier/programs/{pid}/tiers",
+            "matched_terms": [
+              "loyalty",
+              "program"
+            ],
+            "document_field": "heading",
+            "document_text": "loyalty programs",
+            "candidate_text": "loyalty tier programs tiers",
+            "exact_terms": false,
+            "score": 2.754
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/loyalty/offer/programs/{pid}/offers",
+            "matched_terms": [
+              "loyalty",
+              "program"
+            ],
+            "document_field": "heading",
+            "document_text": "loyalty programs",
+            "candidate_text": "loyalty offer programs offers",
+            "exact_terms": false,
+            "score": 2.754
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/loyalty/tier/programs/{pid}/tier-groups",
+            "matched_terms": [
+              "loyalty",
+              "program"
+            ],
+            "document_field": "heading",
+            "document_text": "loyalty programs",
+            "candidate_text": "loyalty tier programs tier-groups",
+            "exact_terms": false,
+            "score": 2.295
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/loyalty/offer/programs/{pid}/vouchers",
+            "matched_terms": [
+              "loyalty",
+              "program"
+            ],
+            "document_field": "heading",
+            "document_text": "loyalty programs",
+            "candidate_text": "loyalty offer programs vouchers",
+            "exact_terms": false,
+            "score": 2.295
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://marketing-common-api.brevo.com/client/feature-toggles",
+      "observations": {
+        "service_origin_not_enabled": 2
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing "
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://marketing-common-api.brevo.com/client/info",
+      "observations": {
+        "service_origin_not_enabled": 4
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing "
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://marketing-common-api.brevo.com/client/upgrade-flags",
+      "observations": {
+        "service_origin_not_enabled": 2
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing "
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://marketing-notification.brevo.com/marketing/notification-list",
+      "observations": {
+        "incomplete_query_shape": 14,
+        "service_origin_not_enabled": 20
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/",
+        "https://app.brevo.com/analytics",
+        "https://app.brevo.com/automation/automations",
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing ",
+        "https://app.brevo.com/contact/forms-app/subscription",
+        "https://app.brevo.com/contact/landing-pages",
+        "https://app.brevo.com/contact/list",
+        "https://app.brevo.com/contact/list-listing",
+        "https://app.brevo.com/contact/segment",
+        "https://app.brevo.com/conversions/listing",
+        "https://app.brevo.com/crm/deals",
+        "https://app.brevo.com/ecommerce",
+        "https://app.brevo.com/loyalty",
+        "https://app.brevo.com/marketing-reports/statistics",
+        "https://app.brevo.com/meetings/offer/all",
+        "https://app.brevo.com/objects",
+        "https://app.brevo.com/phone/dashboard"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://marketing-notification.brevo.com/marketing/user-privilege",
+      "observations": {
+        "service_origin_not_enabled": 20
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/",
+        "https://app.brevo.com/analytics",
+        "https://app.brevo.com/automation/automations",
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing ",
+        "https://app.brevo.com/contact/forms-app/subscription",
+        "https://app.brevo.com/contact/landing-pages",
+        "https://app.brevo.com/contact/list",
+        "https://app.brevo.com/contact/list-listing",
+        "https://app.brevo.com/contact/segment",
+        "https://app.brevo.com/conversions/listing",
+        "https://app.brevo.com/crm/deals",
+        "https://app.brevo.com/ecommerce",
+        "https://app.brevo.com/loyalty",
+        "https://app.brevo.com/marketing-reports/statistics",
+        "https://app.brevo.com/meetings/offer/all",
+        "https://app.brevo.com/objects",
+        "https://app.brevo.com/phone/dashboard"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://marketing-report-statistics.brevo.com/campaigns/calendar",
+      "observations": {
+        "incomplete_query_shape": 1,
+        "eligible": 1
+      },
+      "candidate_tools": [
+        "get_campaigns_calendar_70946839d16c"
+      ],
+      "observed_on": [
+        "https://app.brevo.com/marketing-reports/statistics"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://marketing-report-statistics.brevo.com/campaigns/statistics",
+      "observations": {
+        "incomplete_query_shape": 2,
+        "eligible": 11
+      },
+      "candidate_tools": [
+        "get_campaigns_statistics_d439f8a80867",
+        "get_campaigns_statistics_57d1ffc2a429"
+      ],
+      "observed_on": [
+        "https://app.brevo.com/marketing-reports/statistics"
+      ],
+      "linked_controls": [
+        {
+          "page": "https://app.brevo.com/marketing-reports/statistics",
+          "label": "Campaign statistics date range",
+          "association": "linked_to_filter_change"
+        },
+        {
+          "page": "https://app.brevo.com/marketing-reports/statistics",
+          "label": "Toggle Datepicker",
+          "association": "linked_to_filter_change"
+        }
+      ],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://meetings-api.brevo.com/plan/",
+      "observations": {
+        "service_origin_not_enabled": 2
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/meetings/offer/all"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://meetings-api.brevo.com/users/expert/",
+      "observations": {
+        "service_origin_not_enabled": 3,
+        "no_successful_response": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/meetings/offer/all"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://meetings.brevo.com/assets/locales/en.json",
+      "observations": {
+        "incomplete_query_shape": 1,
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/meetings/offer/all"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://metrics.brevo.com/g/collect",
+      "observations": {
+        "missing_json_response_schema": 16
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/",
+        "https://app.brevo.com/analytics",
+        "https://app.brevo.com/automation/automations",
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing ",
+        "https://app.brevo.com/contact/forms-app/subscription",
+        "https://app.brevo.com/contact/landing-pages",
+        "https://app.brevo.com/contact/list",
+        "https://app.brevo.com/contact/list-listing",
+        "https://app.brevo.com/contact/segment",
+        "https://app.brevo.com/crm/deals",
+        "https://app.brevo.com/loyalty",
+        "https://app.brevo.com/meetings/offer/all",
+        "https://app.brevo.com/phone/dashboard"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://mgln.ai/init",
+      "observations": {
+        "missing_json_response_schema": 16
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/",
+        "https://app.brevo.com/analytics",
+        "https://app.brevo.com/automation/automations",
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing ",
+        "https://app.brevo.com/contact/forms-app/subscription",
+        "https://app.brevo.com/contact/landing-pages",
+        "https://app.brevo.com/contact/list",
+        "https://app.brevo.com/contact/list-listing",
+        "https://app.brevo.com/contact/segment",
+        "https://app.brevo.com/conversions/listing",
+        "https://app.brevo.com/crm/deals",
+        "https://app.brevo.com/loyalty",
+        "https://app.brevo.com/meetings/offer/all",
+        "https://app.brevo.com/phone/dashboard"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://notifications-banner-api.brevo.com/banner-info",
+      "observations": {
+        "incomplete_query_shape": 1,
+        "service_origin_not_enabled": 14,
+        "no_successful_response": 31,
+        "missing_json_response_schema": 7
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/",
+        "https://app.brevo.com/analytics",
+        "https://app.brevo.com/automation/automations",
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing ",
+        "https://app.brevo.com/contact/forms-app/subscription",
+        "https://app.brevo.com/contact/landing-pages",
+        "https://app.brevo.com/contact/list",
+        "https://app.brevo.com/contact/list-listing",
+        "https://app.brevo.com/contact/segment",
+        "https://app.brevo.com/conversions/listing",
+        "https://app.brevo.com/crm/deals",
+        "https://app.brevo.com/ecommerce",
+        "https://app.brevo.com/loyalty",
+        "https://app.brevo.com/marketing-reports/statistics",
+        "https://app.brevo.com/meetings/offer/all",
+        "https://app.brevo.com/objects",
+        "https://app.brevo.com/phone/dashboard"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://notifications-banner-api.brevo.com/banner-info/applications-banner",
+      "observations": {
+        "service_origin_not_enabled": 14,
+        "no_successful_response": 21
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/",
+        "https://app.brevo.com/analytics",
+        "https://app.brevo.com/automation/automations",
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing ",
+        "https://app.brevo.com/contact/forms-app/subscription",
+        "https://app.brevo.com/contact/landing-pages",
+        "https://app.brevo.com/contact/list",
+        "https://app.brevo.com/contact/list-listing",
+        "https://app.brevo.com/contact/segment",
+        "https://app.brevo.com/conversions/listing",
+        "https://app.brevo.com/crm/deals",
+        "https://app.brevo.com/ecommerce",
+        "https://app.brevo.com/loyalty",
+        "https://app.brevo.com/marketing-reports/statistics",
+        "https://app.brevo.com/meetings/offer/all",
+        "https://app.brevo.com/objects",
+        "https://app.brevo.com/phone/dashboard"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://onboarding-api-v2.brevo.com/dashboard-campaign-status",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://onboarding-api-v2.brevo.com/dashboard-contacts",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://onboarding-api-v2.brevo.com/dashboard-information",
+      "observations": {
+        "service_origin_not_enabled": 2
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://onboarding-api-v2.brevo.com/dashboard-transactional-stats",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://onboarding-backend-api.brevo.com/events/dates",
+      "observations": {
+        "incomplete_query_shape": 1,
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://onboarding-backend-api.brevo.com/events/list",
+      "observations": {
+        "incomplete_query_shape": 2,
+        "service_origin_not_enabled": 2
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": [
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/events",
+            "matched_terms": [
+              "event"
+            ],
+            "document_field": "title",
+            "document_text": "events",
+            "candidate_text": "events",
+            "exact_terms": true,
+            "score": 3.012
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/inbound/events",
+            "matched_terms": [
+              "event"
+            ],
+            "document_field": "title",
+            "document_text": "events",
+            "candidate_text": "events",
+            "exact_terms": true,
+            "score": 3.012
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/smtp/statistics/events",
+            "matched_terms": [
+              "event"
+            ],
+            "document_field": "title",
+            "document_text": "events",
+            "candidate_text": "events",
+            "exact_terms": true,
+            "score": 3.012
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/transactionalSMS/statistics/events",
+            "matched_terms": [
+              "event"
+            ],
+            "document_field": "title",
+            "document_text": "events",
+            "candidate_text": "events",
+            "exact_terms": true,
+            "score": 3.012
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/whatsapp/statistics/events",
+            "matched_terms": [
+              "event"
+            ],
+            "document_field": "title",
+            "document_text": "events",
+            "candidate_text": "events",
+            "exact_terms": true,
+            "score": 3.012
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://onboarding-backend-api.brevo.com/homepage/user/widget/list",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://onboarding-backend-api.brevo.com/homepage/widget/list",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://onboarding-backend-api.brevo.com/scores-days",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://onboarding-backend-api.brevo.com/scores-history",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://onboarding-backend-api.brevo.com/settings/ai/agents",
+      "observations": {
+        "service_origin_not_enabled": 4
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing ",
+        "https://app.brevo.com/contact/list",
+        "https://app.brevo.com/crm/deals"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://partnerlinks.io/pr/grc/pk_z9jboYytP0N5B7cMeEtQDnTnhLgsbw5s",
+      "observations": {
+        "missing_json_response_schema": 16
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/",
+        "https://app.brevo.com/analytics",
+        "https://app.brevo.com/automation/automations",
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing ",
+        "https://app.brevo.com/contact/forms-app/subscription",
+        "https://app.brevo.com/contact/landing-pages",
+        "https://app.brevo.com/contact/list",
+        "https://app.brevo.com/contact/list-listing",
+        "https://app.brevo.com/contact/segment",
+        "https://app.brevo.com/conversions/listing",
+        "https://app.brevo.com/crm/deals",
+        "https://app.brevo.com/loyalty",
+        "https://app.brevo.com/meetings/offer/all",
+        "https://app.brevo.com/phone/dashboard"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://ph.brevo.com/array/phc_nQp2LHBNr2FYxDzLpDmYVN7NraM2gjPZJtUTnSgCbX4L/config",
+      "observations": {
+        "service_origin_not_enabled": 16
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/",
+        "https://app.brevo.com/analytics",
+        "https://app.brevo.com/automation/automations",
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing ",
+        "https://app.brevo.com/contact/forms-app/subscription",
+        "https://app.brevo.com/contact/landing-pages",
+        "https://app.brevo.com/contact/list",
+        "https://app.brevo.com/contact/list-listing",
+        "https://app.brevo.com/contact/segment",
+        "https://app.brevo.com/conversions/listing",
+        "https://app.brevo.com/crm/deals",
+        "https://app.brevo.com/loyalty",
+        "https://app.brevo.com/meetings/offer/all",
+        "https://app.brevo.com/phone/dashboard"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://phone-management-api.brevo.com/auth",
+      "observations": {
+        "session_or_side_effect_route": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/phone/dashboard"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://phone-management-api.brevo.com/plan",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/phone/dashboard"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://pricing-backend.brevo.com/public/pricing/api/account/information",
+      "observations": {
+        "service_origin_not_enabled": 2
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/contact/landing-pages"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://pricing-backend.brevo.com/public/pricing/api/credits/usage",
+      "observations": {
+        "service_origin_not_enabled": 2
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/contact/landing-pages"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://pricing-backend.brevo.com/public/pricing/api/get-special-discount-info",
+      "observations": {
+        "missing_json_response_schema": 2
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/contact/landing-pages"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": [
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/products/{id}",
+            "matched_terms": [
+              "get",
+              "info"
+            ],
+            "document_field": "title",
+            "document_text": "get-special-discount-info",
+            "candidate_text": "getProductInfo",
+            "exact_terms": false,
+            "score": 2.222
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/contacts/{identifier}",
+            "matched_terms": [
+              "get",
+              "info"
+            ],
+            "document_field": "title",
+            "document_text": "get-special-discount-info",
+            "candidate_text": "getContactInfo",
+            "exact_terms": false,
+            "score": 2.222
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/categories/{id}",
+            "matched_terms": [
+              "get",
+              "info"
+            ],
+            "document_field": "title",
+            "document_text": "get-special-discount-info",
+            "candidate_text": "getCategoryInfo",
+            "exact_terms": false,
+            "score": 2.222
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://pricing-backend.brevo.com/public/pricing/api/organization/ip",
+      "observations": {
+        "service_origin_not_enabled": 2
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/contact/landing-pages"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://pricing-backend.brevo.com/public/pricing/api/package",
+      "observations": {
+        "service_origin_not_enabled": 2
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/contact/landing-pages"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://pricing-backend.brevo.com/public/pricing/api/plans",
+      "observations": {
+        "service_origin_not_enabled": 2
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/contact/landing-pages"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://pricing-backend.brevo.com/public/pricing/api/plans/ip",
+      "observations": {
+        "service_origin_not_enabled": 2
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/contact/landing-pages"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://pricing-backend.brevo.com/public/pricing/api/user-plans",
+      "observations": {
+        "service_origin_not_enabled": 2
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/contact/landing-pages"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://segments-api.brevo.com/segment/all-contact-owners",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/contact/list"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": [
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/contacts/segments",
+            "matched_terms": [
+              "contact",
+              "segment"
+            ],
+            "document_field": "heading",
+            "document_text": "segment all-contact-owners",
+            "candidate_text": "contacts segments",
+            "exact_terms": false,
+            "score": 3.495
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/contacts",
+            "matched_terms": [
+              "all",
+              "contact"
+            ],
+            "document_field": "title",
+            "document_text": "all-contact-owners",
+            "candidate_text": "Get all the contacts",
+            "exact_terms": false,
+            "score": 2.46
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://segments-api.brevo.com/segment/events/status",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/contact/list"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://segments-api.brevo.com/segment/events/unified",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/contact/list"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://segments-api.brevo.com/segment/folder/listing",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/contact/segment"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": [
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/contacts/folders",
+            "matched_terms": [
+              "folder"
+            ],
+            "document_field": "title",
+            "document_text": "folder",
+            "candidate_text": "folders",
+            "exact_terms": true,
+            "score": 3.681
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://segments-api.brevo.com/segment/listing",
+      "observations": {
+        "incomplete_query_shape": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/contact/segment"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": [
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/contacts/segments",
+            "matched_terms": [
+              "segment"
+            ],
+            "document_field": "title",
+            "document_text": "segment",
+            "candidate_text": "segments",
+            "exact_terms": true,
+            "score": 4.762
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://segments-api.brevo.com/segment/lists",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/contact/list"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": [
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/contacts/folders/{folderId}/lists",
+            "matched_terms": [
+              "list"
+            ],
+            "document_field": "title",
+            "document_text": "lists",
+            "candidate_text": "lists",
+            "exact_terms": true,
+            "score": 1.764
+          },
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "GET",
+            "path": "/contacts/lists",
+            "matched_terms": [
+              "list"
+            ],
+            "document_field": "title",
+            "document_text": "lists",
+            "candidate_text": "lists",
+            "exact_terms": true,
+            "score": 1.764
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://segments-api.brevo.com/segment/unified_object/paths/contact/associations",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/contact/list"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://sidebar-backend.brevo.com/sidebar/api/header/info",
+      "observations": {
+        "service_origin_not_enabled": 25
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/",
+        "https://app.brevo.com/analytics",
+        "https://app.brevo.com/automation/automations",
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing ",
+        "https://app.brevo.com/contact/forms-app/subscription",
+        "https://app.brevo.com/contact/landing-pages",
+        "https://app.brevo.com/contact/list",
+        "https://app.brevo.com/contact/list-listing",
+        "https://app.brevo.com/contact/segment",
+        "https://app.brevo.com/conversions/listing",
+        "https://app.brevo.com/crm/deals",
+        "https://app.brevo.com/ecommerce",
+        "https://app.brevo.com/loyalty",
+        "https://app.brevo.com/marketing-reports/statistics",
+        "https://app.brevo.com/meetings/offer/all",
+        "https://app.brevo.com/objects",
+        "https://app.brevo.com/phone/dashboard"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://sidebar-backend.brevo.com/sidebar/api/metaInfo",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/automation/automations"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://sidebar-backend.brevo.com/sidebar/api/v2/brevo/config/listing",
+      "observations": {
+        "service_origin_not_enabled": 19,
+        "no_successful_response": 2
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/",
+        "https://app.brevo.com/analytics",
+        "https://app.brevo.com/automation/automations",
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing ",
+        "https://app.brevo.com/contact/forms-app/subscription",
+        "https://app.brevo.com/contact/landing-pages",
+        "https://app.brevo.com/contact/list",
+        "https://app.brevo.com/contact/list-listing",
+        "https://app.brevo.com/contact/segment",
+        "https://app.brevo.com/conversions/listing",
+        "https://app.brevo.com/crm/deals",
+        "https://app.brevo.com/ecommerce",
+        "https://app.brevo.com/loyalty",
+        "https://app.brevo.com/marketing-reports/statistics",
+        "https://app.brevo.com/meetings/offer/all",
+        "https://app.brevo.com/objects",
+        "https://app.brevo.com/phone/dashboard"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://sidebar-backend.brevo.com/sidebar/api/v2/credit",
+      "observations": {
+        "incomplete_query_shape": 16,
+        "service_origin_not_enabled": 21,
+        "no_successful_response": 2
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/",
+        "https://app.brevo.com/analytics",
+        "https://app.brevo.com/automation/automations",
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing ",
+        "https://app.brevo.com/contact/forms-app/subscription",
+        "https://app.brevo.com/contact/landing-pages",
+        "https://app.brevo.com/contact/list",
+        "https://app.brevo.com/contact/list-listing",
+        "https://app.brevo.com/contact/segment",
+        "https://app.brevo.com/conversions/listing",
+        "https://app.brevo.com/crm/deals",
+        "https://app.brevo.com/ecommerce",
+        "https://app.brevo.com/loyalty",
+        "https://app.brevo.com/marketing-reports/statistics",
+        "https://app.brevo.com/meetings/offer/all",
+        "https://app.brevo.com/objects",
+        "https://app.brevo.com/phone/dashboard"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://sidebar-backend.brevo.com/sidebar/api/v4/brevo/listing",
+      "observations": {
+        "service_origin_not_enabled": 20
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/",
+        "https://app.brevo.com/analytics",
+        "https://app.brevo.com/automation/automations",
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing ",
+        "https://app.brevo.com/contact/forms-app/subscription",
+        "https://app.brevo.com/contact/landing-pages",
+        "https://app.brevo.com/contact/list",
+        "https://app.brevo.com/contact/list-listing",
+        "https://app.brevo.com/contact/segment",
+        "https://app.brevo.com/conversions/listing",
+        "https://app.brevo.com/crm/deals",
+        "https://app.brevo.com/ecommerce",
+        "https://app.brevo.com/loyalty",
+        "https://app.brevo.com/marketing-reports/statistics",
+        "https://app.brevo.com/meetings/offer/all",
+        "https://app.brevo.com/objects",
+        "https://app.brevo.com/phone/dashboard"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://static.brevo.com/js/countries.json",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/phone/dashboard"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://tag-engine.brevo.com/tags",
+      "observations": {
+        "service_origin_not_enabled": 2
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing "
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://unified-objects.brevo.com/app/objects/plan",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/objects"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://unified-objects.brevo.com/app/objects/user/info",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/objects"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://unified-objects.brevo.com/app/objects/view",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/objects"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://views-manager-service.brevo.com/view/listing/hidden",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/contact/list"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://views-manager-service.brevo.com/view/listing/visible",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/contact/list"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://workflow-apis.brevo.com/v1/sidebar/contactCount",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/automation/automations"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://workflow-apis.brevo.com/v1/sidebar/deferredCount",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/automation/automations"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://workflow-apis.brevo.com/v1/workflow/bannerDetails",
+      "observations": {
+        "service_origin_not_enabled": 2
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/automation/automations"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://workflow-apis.brevo.com/v1/workflow/metaInfo",
+      "observations": {
+        "service_origin_not_enabled": 2
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/automation/automations"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://workflow-apis.brevo.com/v1/workflow/showDeferredNotification",
+      "observations": {
+        "service_origin_not_enabled": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/automation/automations"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "POST",
+      "url": "https://596808a16dec4fc39413bf34b0a70240.apm.eu-west-1.aws.cloud.es.io/intake/v2/rum/events",
+      "observations": {
+        "unsupported_method": 34
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/",
+        "https://app.brevo.com/automation/automations",
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing ",
+        "https://app.brevo.com/contact/forms-app/subscription",
+        "https://app.brevo.com/contact/list",
+        "https://app.brevo.com/contact/list-listing",
+        "https://app.brevo.com/contact/segment",
+        "https://app.brevo.com/conversions/listing",
+        "https://app.brevo.com/crm/deals",
+        "https://app.brevo.com/ecommerce",
+        "https://app.brevo.com/loyalty",
+        "https://app.brevo.com/meetings/offer/all",
+        "https://app.brevo.com/objects",
+        "https://app.brevo.com/phone/dashboard"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": [
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "POST",
+            "path": "/events",
+            "matched_terms": [
+              "event"
+            ],
+            "document_field": "title",
+            "document_text": "events",
+            "candidate_text": "events",
+            "exact_terms": true,
+            "score": 3.486
+          }
+        ]
+      }
+    },
+    {
+      "method": "POST",
+      "url": "https://ad.doubleclick.net/ccm/s/collect",
+      "observations": {
+        "unsupported_method": 5
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/",
+        "https://app.brevo.com/contact/landing-pages",
+        "https://app.brevo.com/loyalty",
+        "https://app.brevo.com/meetings/offer/all"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "POST",
+      "url": "https://api.amplitude.com/",
+      "observations": {
+        "unsupported_method": 16
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/",
+        "https://app.brevo.com/analytics",
+        "https://app.brevo.com/automation/automations",
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing ",
+        "https://app.brevo.com/contact/forms-app/subscription",
+        "https://app.brevo.com/contact/landing-pages",
+        "https://app.brevo.com/contact/list",
+        "https://app.brevo.com/contact/list-listing",
+        "https://app.brevo.com/contact/segment",
+        "https://app.brevo.com/conversions/listing",
+        "https://app.brevo.com/crm/deals",
+        "https://app.brevo.com/loyalty",
+        "https://app.brevo.com/meetings/offer/all",
+        "https://app.brevo.com/phone/dashboard"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "POST",
+      "url": "https://app.brevo.com/cdn-cgi/challenge-platform/h/g/fo/{value}/{value}/{value}",
+      "observations": {
+        "unsupported_method": 3
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/contact/list"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "POST",
+      "url": "https://app.brevo.com/cdn-cgi/rum",
+      "observations": {
+        "unsupported_method": 27
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/",
+        "https://app.brevo.com/analytics",
+        "https://app.brevo.com/automation/automations",
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing ",
+        "https://app.brevo.com/contact/forms-app/subscription",
+        "https://app.brevo.com/contact/landing-pages",
+        "https://app.brevo.com/contact/list",
+        "https://app.brevo.com/contact/list-listing",
+        "https://app.brevo.com/contact/segment",
+        "https://app.brevo.com/conversions/listing",
+        "https://app.brevo.com/crm/deals",
+        "https://app.brevo.com/ecommerce",
+        "https://app.brevo.com/loyalty",
+        "https://app.brevo.com/marketing-reports/statistics",
+        "https://app.brevo.com/meetings/offer/all",
+        "https://app.brevo.com/objects",
+        "https://app.brevo.com/phone/dashboard"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "POST",
+      "url": "https://bzr.openai.com/v1/sdk/events",
+      "observations": {
+        "unsupported_method": 27
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/",
+        "https://app.brevo.com/analytics",
+        "https://app.brevo.com/automation/automations",
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing ",
+        "https://app.brevo.com/contact/forms-app/subscription",
+        "https://app.brevo.com/contact/landing-pages",
+        "https://app.brevo.com/contact/list",
+        "https://app.brevo.com/contact/list-listing",
+        "https://app.brevo.com/contact/segment",
+        "https://app.brevo.com/conversions/listing",
+        "https://app.brevo.com/crm/deals",
+        "https://app.brevo.com/ecommerce",
+        "https://app.brevo.com/loyalty",
+        "https://app.brevo.com/meetings/offer/all",
+        "https://app.brevo.com/phone/dashboard"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": [
+          {
+            "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+            "method": "POST",
+            "path": "/events",
+            "matched_terms": [
+              "event"
+            ],
+            "document_field": "title",
+            "document_text": "events",
+            "candidate_text": "events",
+            "exact_terms": true,
+            "score": 3.486
+          }
+        ]
+      }
+    },
+    {
+      "method": "POST",
+      "url": "https://dt.brevo.com/",
+      "observations": {
+        "unsupported_method": 18
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/",
+        "https://app.brevo.com/analytics",
+        "https://app.brevo.com/automation/automations",
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing ",
+        "https://app.brevo.com/contact/forms-app/subscription",
+        "https://app.brevo.com/contact/landing-pages",
+        "https://app.brevo.com/contact/list",
+        "https://app.brevo.com/contact/list-listing",
+        "https://app.brevo.com/contact/segment",
+        "https://app.brevo.com/conversions/listing",
+        "https://app.brevo.com/crm/deals",
+        "https://app.brevo.com/loyalty",
+        "https://app.brevo.com/meetings/offer/all",
+        "https://app.brevo.com/phone/dashboard"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "POST",
+      "url": "https://in-automate.brevo.com/p",
+      "observations": {
+        "unsupported_method": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/billing/account/plans/subscriptions"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "POST",
+      "url": "https://inapp.planhat.com/msg/{value}",
+      "observations": {
+        "unsupported_method": 3
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/",
+        "https://app.brevo.com/contact/landing-pages",
+        "https://app.brevo.com/conversions/listing"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "POST",
+      "url": "https://k.clarity.ms/collect",
+      "observations": {
+        "unsupported_method": 17
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/",
+        "https://app.brevo.com/analytics",
+        "https://app.brevo.com/automation/automations",
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing ",
+        "https://app.brevo.com/contact/forms-app/subscription",
+        "https://app.brevo.com/contact/landing-pages",
+        "https://app.brevo.com/contact/list",
+        "https://app.brevo.com/contact/list-listing",
+        "https://app.brevo.com/contact/segment",
+        "https://app.brevo.com/conversions/listing",
+        "https://app.brevo.com/crm/deals",
+        "https://app.brevo.com/loyalty",
+        "https://app.brevo.com/meetings/offer/all",
+        "https://app.brevo.com/phone/dashboard"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "POST",
+      "url": "https://mgln.ai/view",
+      "observations": {
+        "unsupported_method": 17
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/",
+        "https://app.brevo.com/analytics",
+        "https://app.brevo.com/automation/automations",
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing ",
+        "https://app.brevo.com/contact/forms-app/subscription",
+        "https://app.brevo.com/contact/landing-pages",
+        "https://app.brevo.com/contact/list",
+        "https://app.brevo.com/contact/list-listing",
+        "https://app.brevo.com/contact/segment",
+        "https://app.brevo.com/conversions/listing",
+        "https://app.brevo.com/crm/deals",
+        "https://app.brevo.com/loyalty",
+        "https://app.brevo.com/meetings/offer/all",
+        "https://app.brevo.com/phone/dashboard"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "POST",
+      "url": "https://ph.brevo.com/e/",
+      "observations": {
+        "unsupported_method": 16
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/",
+        "https://app.brevo.com/analytics",
+        "https://app.brevo.com/automation/automations",
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing ",
+        "https://app.brevo.com/contact/forms-app/subscription",
+        "https://app.brevo.com/contact/landing-pages",
+        "https://app.brevo.com/contact/list",
+        "https://app.brevo.com/contact/list-listing",
+        "https://app.brevo.com/contact/segment",
+        "https://app.brevo.com/conversions/listing",
+        "https://app.brevo.com/crm/deals",
+        "https://app.brevo.com/loyalty",
+        "https://app.brevo.com/meetings/offer/all",
+        "https://app.brevo.com/phone/dashboard"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "POST",
+      "url": "https://ph.brevo.com/i/v0/e/",
+      "observations": {
+        "unsupported_method": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/meetings/offer/all"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "POST",
+      "url": "https://px.ads.linkedin.com/wa/",
+      "observations": {
+        "unsupported_method": 27
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/",
+        "https://app.brevo.com/analytics",
+        "https://app.brevo.com/automation/automations",
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing ",
+        "https://app.brevo.com/contact/forms-app/subscription",
+        "https://app.brevo.com/contact/landing-pages",
+        "https://app.brevo.com/contact/list",
+        "https://app.brevo.com/contact/list-listing",
+        "https://app.brevo.com/contact/segment",
+        "https://app.brevo.com/conversions/listing",
+        "https://app.brevo.com/crm/deals",
+        "https://app.brevo.com/loyalty",
+        "https://app.brevo.com/meetings/offer/all",
+        "https://app.brevo.com/phone/dashboard"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "POST",
+      "url": "https://r.clarity.ms/collect",
+      "observations": {
+        "unsupported_method": 11
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/",
+        "https://app.brevo.com/analytics",
+        "https://app.brevo.com/automation/automations",
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing ",
+        "https://app.brevo.com/contact/list-listing",
+        "https://app.brevo.com/contact/segment",
+        "https://app.brevo.com/conversions/listing",
+        "https://app.brevo.com/crm/deals",
+        "https://app.brevo.com/loyalty",
+        "https://app.brevo.com/meetings/offer/all"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "POST",
+      "url": "https://rs.fullstory.com/rec/bundle/v2",
+      "observations": {
+        "unsupported_method": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/phone/dashboard"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "POST",
+      "url": "https://rs.fullstory.com/rec/page",
+      "observations": {
+        "unsupported_method": 3
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/meetings/offer/all",
+        "https://app.brevo.com/objects",
+        "https://app.brevo.com/phone/dashboard"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "POST",
+      "url": "https://segments-api.brevo.com/segment/count",
+      "observations": {
+        "unsupported_method": 3
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/contact/landing-pages",
+        "https://app.brevo.com/contact/list"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "POST",
+      "url": "https://segments-api.brevo.com/segment/paginated_count",
+      "observations": {
+        "unsupported_method": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/contact/list"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "POST",
+      "url": "https://segments-api.brevo.com/segment/query",
+      "observations": {
+        "unsupported_method": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/contact/list"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "POST",
+      "url": "https://siteintercept.qualtrics.com/WRSiteInterceptEngine/Targeting.php",
+      "observations": {
+        "unsupported_method": 20
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/",
+        "https://app.brevo.com/analytics",
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing ",
+        "https://app.brevo.com/contact/forms-app/subscription",
+        "https://app.brevo.com/contact/list",
+        "https://app.brevo.com/contact/list-listing",
+        "https://app.brevo.com/contact/segment",
+        "https://app.brevo.com/conversions/listing",
+        "https://app.brevo.com/loyalty",
+        "https://app.brevo.com/meetings/offer/all"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "POST",
+      "url": "https://www.google-analytics.com/g/collect",
+      "observations": {
+        "unsupported_method": 1
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/conversions/listing"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    },
+    {
+      "method": "POST",
+      "url": "https://www.google.com/ccm/collect",
+      "observations": {
+        "unsupported_method": 27
+      },
+      "candidate_tools": [],
+      "observed_on": [
+        "https://app.brevo.com/",
+        "https://app.brevo.com/analytics",
+        "https://app.brevo.com/automation/automations",
+        "https://app.brevo.com/billing/account/plans/subscriptions",
+        "https://app.brevo.com/campaigns/listing",
+        "https://app.brevo.com/campaigns/listing ",
+        "https://app.brevo.com/contact/forms-app/subscription",
+        "https://app.brevo.com/contact/landing-pages",
+        "https://app.brevo.com/contact/list",
+        "https://app.brevo.com/contact/list-listing",
+        "https://app.brevo.com/contact/segment",
+        "https://app.brevo.com/conversions/listing",
+        "https://app.brevo.com/crm/deals",
+        "https://app.brevo.com/loyalty",
+        "https://app.brevo.com/meetings/offer/all",
+        "https://app.brevo.com/phone/dashboard"
+      ],
+      "linked_controls": [],
+      "api_comparison": {
+        "status": "unmatched",
+        "sources": [],
+        "operation_candidates": []
+      }
+    }
+  ]
+}

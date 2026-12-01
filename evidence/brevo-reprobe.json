@@ -1,0 +1,46 @@
+{
+  "url": "https://app.brevo.com/marketing-reports/statistics",
+  "status": "observed",
+  "interaction_candidates_seen": 1,
+  "interactions_probed": 1,
+  "settle_seconds": 2,
+  "probe_budget": 8,
+  "page_limit": 1,
+  "preserved_page_requests": 25,
+  "preserved_pending_pages": 26,
+  "probe": {
+    "control": {
+      "index": 1,
+      "label": "Toggle Datepicker",
+      "kind": "date_range"
+    },
+    "status": "changed",
+    "blocked_requests": 1,
+    "confirmed_requests": [
+      {
+        "method": "GET",
+        "url": "https://marketing-report-statistics.brevo.com/campaigns/statistics",
+        "status": 200,
+        "query_changed": true
+      },
+      {
+        "method": "GET",
+        "url": "https://marketing-report-statistics.brevo.com/campaigns/statistics",
+        "status": 200,
+        "query_changed": true
+      },
+      {
+        "method": "GET",
+        "url": "https://marketing-report-statistics.brevo.com/campaigns/statistics",
+        "status": 200,
+        "query_changed": true
+      }
+    ],
+    "calendar_route_seen_during_probe": false
+  },
+  "mcp": {
+    "transport": "stdio",
+    "run_id": "43f8093c3e9c4069f9f334b1529aed6420e00303d20044d833bd34fdf7b6b839",
+    "linked_to_filter_change": 2
+  }
+}

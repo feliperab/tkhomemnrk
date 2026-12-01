@@ -1,0 +1,144 @@
+{
+  "site": "Gitea",
+  "version": "28.4.0",
+  "environment": "disposable local instance, fresh browser profile, Stagehand and SQLite",
+  "start": "http://127.0.0.1:33160/issues",
+  "login_gate": {
+    "anonymous_target_http_status": 303,
+    "before_login_decision_request_count": 0,
+    "before_login_inventory_created": false,
+    "login_redirect_path": "/user/login?redirect_to=%2Fissues",
+    "authenticated_selector": "a[href=\"/user/settings\"]"
+  },
+  "discovery_configuration": {
+    "page_limit": 10,
+    "feature_page_limit": 20,
+    "seeded_sitemap": "https://docs.gitea.com/sitemap-index.xml",
+    "documentation_decisions": "Six Codex decisions, replayed by matching page and chosen link URLs"
+  },
+  "documentation": {
+    "document_counts": {
+      "api": 3,
+      "features": 21
+    },
+    "examples": [
+      "http://127.0.0.1:33160/api/swagger",
+      "https://docs.gitea.com/",
+      "https://docs.gitea.com/installation/comparison/",
+      "https://docs.gitea.com/api/",
+      "https://docs.gitea.com/development/api-usage/"
+    ],
+    "feature_visited": 20,
+    "feature_pending": 3,
+    "feature_errors": [],
+    "errors": [],
+    "api_pages_in_feature_sample": [
+      "https://docs.gitea.com/api/operations/repo-change-files/",
+      "https://docs.gitea.com/api/operations/repo-get-contents/"
+    ]
+  },
+  "openapi": {
+    "sources": [
+      {
+        "url": "http://127.0.0.1:33160/openapi3.v1.json",
+        "sha256": "e61f2aa71c1c43b060bcad40c1cbf9e24ed546a1ba4b6e04d65e0556f2045ccd",
+        "operation_count": 537,
+        "contract_error_counts": {}
+      },
+      {
+        "url": "http://127.0.0.1:33160/swagger.v1.json",
+        "sha256": "ff56d3d5bd1abdd37f6a1e676276263f17b8ac483e7f6b894a3ff59daebe7c87",
+        "operation_count": 537,
+        "contract_error_counts": {}
+      },
+      {
+        "url": "https://docs.gitea.com/openapi3-28.json",
+        "sha256": "eece0ee8e5afd63c95c2bcb8923dc55fe71deae9b8c534236f60146e31be71c2",
+        "operation_count": 537,
+        "contract_error_counts": {}
+      },
+      {
+        "url": "https://docs.gitea.com/swagger-28.json",
+        "sha256": "414d8a063595a7b72eb8b00499c3be17841a40e20a7017d8857e71d1ae950d8e",
+        "operation_count": 537,
+        "contract_error_counts": {}
+      },
+      {
+        "url": "https://gitea.your.host/swagger.v1.json",
+        "error": "ScannerError",
+        "sha256": null,
+        "operation_count": 0,
+        "contract_error_counts": {}
+      }
+    ],
+    "distinct_method_path_pairs": 537
+  },
+  "sitemap": {
+    "parsed": [
+      "https://docs.gitea.com/sitemap-0.xml",
+      "https://docs.gitea.com/sitemap-index.xml"
+    ],
+    "url_count": 6844,
+    "pending": [],
+    "errors": [
+      {
+        "url": "http://127.0.0.1:33160/sitemap.xml",
+        "error": "HTTPStatusError",
+        "status": 303
+      },
+      {
+        "url": "https://docs.gitea.com/sitemap.xml",
+        "error": "HTTPStatusError",
+        "status": 404
+      }
+    ],
+    "robots_errors": [
+      {
+        "url": "http://127.0.0.1:33160/robots.txt",
+        "error": "HTTPStatusError",
+        "status": 404
+      }
+    ]
+  },
+  "application_inventory": {
+    "page_counts": {
+      "observed": 10
+    },
+    "control_observations": 377,
+    "form_observations": 23,
+    "http_exchange_observations": 23,
+    "application_queue_pending": 35,
+    "sitemap_queue_pending": 0
+  },
+  "fixed_collection_failure": "A form field named action shadowed the HTML form action property and stopped the initial inventory.",
+  "catalog_mcp": {
+    "transport": "stdio",
+    "catalog_site_found": true,
+    "samples": [
+      {
+        "kind": "page",
+        "query": "/issues",
+        "matches": 1,
+        "label": "http://127.0.0.1:33160/issues",
+        "evidence_links": 0
+      },
+      {
+        "kind": "api_operation",
+        "query": "Get a repository",
+        "matches": 16,
+        "label": "Get a repository",
+        "evidence_links": 1,
+        "operation_id": "repoGet",
+        "contract_available": true,
+        "source": "http://127.0.0.1:33160/swagger.v1.json"
+      },
+      {
+        "kind": "documentation",
+        "query": "Compared to other Git hosting",
+        "matches": 1,
+        "label": "Compared to other Git hosting | Gitea Documentation",
+        "evidence_links": 0
+      }
+    ]
+  }
+}

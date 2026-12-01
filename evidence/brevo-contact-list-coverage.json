@@ -1,0 +1,108 @@
+{
+  "interface_page": "https://app.brevo.com/contact/list-listing",
+  "feature_document": "https://help.brevo.com/hc/en-us/articles/5526943347858-Create-folders-and-lists-to-organize-your-contacts",
+  "feature_document_listed_in_collected_sitemap": true,
+  "public_specification": "data/brevo.openapi-1.yaml",
+  "comparison": [
+    {
+      "capability": "List contact folders",
+      "observed_method": "GET",
+      "observed_route": "https://contacts-api-v2.brevo.com/lists/get-folders",
+      "observed_status": 200,
+      "observed_collection": "folders_data",
+      "observed_identity_fields": [
+        "folder_id",
+        "folder_name"
+      ],
+      "public_operation": "GET /contacts/folders",
+      "public_collection": "folders",
+      "public_identity_fields": [
+        "id",
+        "name"
+      ],
+      "finding": "The public API lists contact folders and returned JSON conforming to the archived operation contract.",
+      "public_mcp_verification": {
+        "tool": "api_getFolders",
+        "operation_id": "getFolders",
+        "arguments": {
+          "query": {
+            "limit": 1
+          }
+        },
+        "request": "GET https://api.brevo.com/v3/contacts/folders?limit=1",
+        "status": 200,
+        "response_contract_validated": true,
+        "client": "MCP ClientSession over in-memory transport"
+      }
+    },
+    {
+      "capability": "List contact lists in a folder",
+      "observed_method": "GET",
+      "observed_route": "https://contacts-api-v2.brevo.com/lists/get-lists",
+      "observed_status": 200,
+      "observed_query_fields": [
+        "folder_id",
+        "limit",
+        "offset",
+        "sort_key",
+        "sort_order"
+      ],
+      "observed_collection": "data",
+      "observed_identity_fields": [
+        "id",
+        "name",
+        "list_parent"
+      ],
+      "public_operation": "GET /contacts/folders/{folderId}/lists",
+      "public_collection": "lists",
+      "public_identity_fields": [
+        "id",
+        "name"
+      ],
+      "finding": "The public specification documents enumeration of contact lists scoped to a folder.",
+      "public_ordering": "Creation order, ascending or descending via sort. Descending by default.",
+      "documented_difference": "The public operation has no sort-key selector and does not declare list_parent in each result. The folder ID is supplied in the request path.",
+      "public_mcp_simulation": {
+        "tool": "api_getFolderLists",
+        "operation_id": "getFolderLists",
+        "arguments": {
+          "path": {
+            "folderId": 42
+          },
+          "query": {
+            "limit": 10,
+            "sort": "asc"
+          }
+        },
+        "request": "GET https://api.brevo.com/v3/contacts/folders/42/lists?limit=10&sort=asc",
+        "response_source": "Archived OpenAPI HTTP 200 example",
+        "response_contract_validated": true,
+        "live_http": false
+      },
+      "public_mcp_verification": {
+        "tool": "api_getFolderLists",
+        "operation_id": "getFolderLists",
+        "client": "MCP ClientSession over in-memory transport",
+        "account": "Original Brevo account associated with the archived public credential",
+        "folder_lookup_status": 200,
+        "query_limit": 10,
+        "sort_statuses": {
+          "asc": 200,
+          "desc": 200
+        },
+        "items_per_response": 1,
+        "response_contract_validated": true,
+        "returned_item_fields": [
+          "id",
+          "name",
+          "totalBlacklisted",
+          "totalSubscribers",
+          "uniqueSubscribers"
+        ],
+        "ordering_verified": false,
+        "ordering_limitation": "The selected folder returned one list in both responses."
+      }
+    }
+  ],
+  "verification": "MCP verified folder and list enumeration against the live public API. The list response fields differ from the archived UI observation. The application-specific sort key and ordering parity remain unverified."
+}

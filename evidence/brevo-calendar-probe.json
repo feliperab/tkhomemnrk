@@ -1,0 +1,57 @@
+{
+  "url": "https://app.brevo.com/marketing-reports/statistics",
+  "settle_seconds": 2,
+  "control": {
+    "index": 1,
+    "label": "Toggle Datepicker",
+    "kind": "date_range"
+  },
+  "status": "changed",
+  "blocked_requests": 1,
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://marketing-report-statistics.brevo.com/campaigns/statistics",
+      "status": 200,
+      "query_keys": [
+        "startDate",
+        "endDate",
+        "page",
+        "pageSize",
+        "sortBy",
+        "sortOrder",
+        "campaignType"
+      ],
+      "query_changed": true
+    },
+    {
+      "method": "GET",
+      "url": "https://marketing-report-statistics.brevo.com/campaigns/statistics",
+      "status": 200,
+      "query_keys": [
+        "startDate",
+        "endDate",
+        "page",
+        "pageSize",
+        "sortBy",
+        "sortOrder",
+        "campaignType"
+      ],
+      "query_changed": true
+    },
+    {
+      "method": "GET",
+      "url": "https://marketing-report-statistics.brevo.com/campaigns/statistics",
+      "status": 200,
+      "query_keys": [
+        "startDate",
+        "endDate",
+        "page",
+        "pageSize",
+        "sortBy",
+        "sortOrder"
+      ],
+      "query_changed": true
+    }
+  ]
+}

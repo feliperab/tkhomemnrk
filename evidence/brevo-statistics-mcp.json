@@ -1,0 +1,52 @@
+{
+  "tool": "get_campaigns_statistics_d439f8a80867",
+  "query": {
+    "startDate": "2026-11-10",
+    "endDate": "2026-11-17",
+    "page": "1",
+    "pageSize": "1",
+    "sortBy": "sendDate",
+    "sortOrder": "desc"
+  },
+  "http_requests_to_statistics": 1,
+  "status": 200,
+  "response_keys": [
+    "data",
+    "source",
+    "total"
+  ],
+  "aggregate_fields": [
+    "totalAppleMppOpensRatePercentage",
+    "totalCalculatedClickRate",
+    "totalCalculatedClicks",
+    "totalCalculatedOpenRate",
+    "totalCalculatedOpens",
+    "totalCalculatedTotalOpens",
+    "totalClickedPercent",
+    "totalDeliveredEmailWithoutProxy",
+    "totalEstimatedOpens",
+    "totalKnownOpens",
+    "totalOpenNonUnique",
+    "totalOpenNonUniqueWithAppleMpp",
+    "totalOpensWithAppleMpp",
+    "totalProxyOpens",
+    "totalUnsubPercent",
+    "totalViewedPercent",
+    "total_bounces",
+    "total_clicked",
+    "total_count",
+    "total_delivered",
+    "total_delivered_email",
+    "total_replied",
+    "total_sent",
+    "total_unsub",
+    "total_viewed",
+    "totalknownOpensRatePercentage"
+  ],
+  "campaign_rows": 0,
+  "ui_filter_unchanged": true,
+  "graph_relations": [
+    "observed_on",
+    "observed_with_changed_query"
+  ]
+}

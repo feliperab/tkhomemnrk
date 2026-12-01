@@ -1,0 +1,9 @@
+{
+  "run_id": "7ca6df718c13ae8456bddfd35b1256fe10f6b09e76b7c55ae1caefabf9db8f83",
+  "tool": "get_campaigns_calendar_70946839d16c",
+  "query": {
+    "startDate": "2026-11-10",
+    "endDate": "2026-11-17"
+  },
+  "validated_response_type": "dict"
+}

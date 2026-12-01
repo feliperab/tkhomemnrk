@@ -1,0 +1,103 @@
+{
+  "site": "https://app.brevo.com",
+  "run_id": "6ad5555ce16924a81bf0af5a4fa33287548a5d336ed2543672cbc689067f1691",
+  "audited_service_origins": [
+    "https://crm-backend-api.brevo.com",
+    "https://marketing-report-statistics.brevo.com"
+  ],
+  "sitemap_listed_feature_pages": 825,
+  "feature_pages": 842,
+  "feature_pages_with_ui_candidates": 150,
+  "feature_pages_with_api_candidates": 305,
+  "api_operations_compared": 292,
+  "route_evidence_observations": {
+    "unmatched": 514
+  },
+  "distinct_routes": {
+    "GET": 86,
+    "POST": 16
+  },
+  "distinct_routes_without_published_tool": {
+    "GET": 79,
+    "POST": 16
+  },
+  "feature_crawl_error_types": {
+    "OutsideFeatureSection": 35,
+    "InvalidDocumentLocation": 31,
+    "DocumentHTTPError": 12,
+    "RPCError": 2
+  },
+  "actions": [
+    {
+      "name": "get_crm_backend_accounts_7b242d39d0c2",
+      "origin": "https://crm-backend-api.brevo.com",
+      "path": "/crm/backend/accounts",
+      "query_keys": [],
+      "publication": "startup_verified"
+    },
+    {
+      "name": "get_crm_backend_contact_attributes_c22edce3164e",
+      "origin": "https://crm-backend-api.brevo.com",
+      "path": "/crm/backend/contact-attributes",
+      "query_keys": [],
+      "publication": "startup_verified"
+    },
+    {
+      "name": "get_crm_backend_organization_info_3cdf80c7381b",
+      "origin": "https://crm-backend-api.brevo.com",
+      "path": "/crm/backend/organization-info",
+      "query_keys": [],
+      "publication": "startup_verified"
+    },
+    {
+      "name": "get_crm_backend_organization_config_2301bdb4edfb",
+      "origin": "https://crm-backend-api.brevo.com",
+      "path": "/crm/backend/organization/config",
+      "query_keys": [],
+      "publication": "startup_verified"
+    },
+    {
+      "name": "get_crm_backend_plan_manager_info_91eb2fd82e69",
+      "origin": "https://crm-backend-api.brevo.com",
+      "path": "/crm/backend/plan-manager-info",
+      "query_keys": [],
+      "publication": "startup_verified"
+    },
+    {
+      "name": "get_crm_backend_tasktypes_5e2a9ed8cfe8",
+      "origin": "https://crm-backend-api.brevo.com",
+      "path": "/crm/backend/tasktypes",
+      "query_keys": [],
+      "publication": "startup_verified"
+    },
+    {
+      "name": "get_campaigns_statistics_d439f8a80867",
+      "origin": "https://marketing-report-statistics.brevo.com",
+      "path": "/campaigns/statistics",
+      "query_keys": [
+        "startDate",
+        "endDate",
+        "page",
+        "pageSize",
+        "sortBy",
+        "sortOrder"
+      ],
+      "publication": "verification_on_call"
+    },
+    {
+      "name": "get_campaigns_statistics_57d1ffc2a429",
+      "origin": "https://marketing-report-statistics.brevo.com",
+      "path": "/campaigns/statistics",
+      "query_keys": [
+        "startDate",
+        "endDate",
+        "page",
+        "pageSize",
+        "sortBy",
+        "sortOrder",
+        "campaignType"
+      ],
+      "publication": "verification_on_call"
+    }
+  ]
+}

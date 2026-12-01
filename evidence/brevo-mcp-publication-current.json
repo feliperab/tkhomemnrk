@@ -1,0 +1,36 @@
+{
+  "run_id": "7ca6df718c13ae8456bddfd35b1256fe10f6b09e76b7c55ae1caefabf9db8f83",
+  "account": "separate Brevo evaluator account",
+  "observed_routes": 138,
+  "service_origins": [
+    "https://contacts-api-v2.brevo.com",
+    "https://crm-backend-api.brevo.com",
+    "https://marketing-report-statistics.brevo.com"
+  ],
+  "published_candidates": [
+    "get_campaigns_calendar_70946839d16c",
+    "get_campaigns_statistics_57d1ffc2a429",
+    "get_campaigns_statistics_d439f8a80867",
+    "get_crm_backend_accounts_7b242d39d0c2",
+    "get_crm_backend_contact_attributes_c22edce3164e",
+    "get_crm_backend_object_config_attribute_gr_3c95ecc35bd6",
+    "get_crm_backend_organization_config_2301bdb4edfb",
+    "get_crm_backend_pipeline_pipeline_template_7e4fba756c21",
+    "get_crm_backend_plan_manager_info_91eb2fd82e69",
+    "get_crm_backend_tasktypes_5e2a9ed8cfe8",
+    "get_feature_toggle_56a9611f5829",
+    "get_lists_get_folders_e6a73f95cfeb",
+    "get_lists_get_lists_68c9209d0c40",
+    "get_v3_app_objects_contact_attributes_34e1406261af"
+  ],
+  "unavailable_candidates": [],
+  "verified_at_startup": 7,
+  "parameterized_candidates_verified_on_call": 7,
+  "excluded_by_response_contract": [
+    {
+      "method": "GET",
+      "url": "https://crm-backend-api.brevo.com/crm/backend/organization-info",
+      "reason": "credential_field_in_observed_response"
+    }
+  ]
+}

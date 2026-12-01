@@ -1,0 +1,221 @@
+[
+  {
+    "label": "List contact folders",
+    "status": "documented",
+    "rationale": "The archived interface and documented operation both enumerate contact folders. The public MCP tool returned HTTP 200 and validated its response contract.",
+    "page": "https://app.brevo.com/contact/list-listing",
+    "route": "https://contacts-api-v2.brevo.com/lists/get-folders",
+    "method": "GET",
+    "document": "https://help.brevo.com/hc/en-us/articles/5526943347858-Create-folders-and-lists-to-organize-your-contacts",
+    "equivalent_operations": [
+      {
+        "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+        "method": "GET",
+        "path": "/contacts/folders"
+      }
+    ]
+  },
+  {
+    "label": "List contact lists within a folder",
+    "status": "documented",
+    "rationale": "Both routes enumerate lists scoped to a folder. The public contract supplies the folder ID in the path. The public MCP tool returned HTTP 200 for both tested sort orders.",
+    "page": "https://app.brevo.com/contact/list-listing",
+    "route": "https://contacts-api-v2.brevo.com/lists/get-lists",
+    "method": "GET",
+    "document": "https://help.brevo.com/hc/en-us/articles/5526943347858-Create-folders-and-lists-to-organize-your-contacts",
+    "equivalent_operations": [
+      {
+        "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+        "method": "GET",
+        "path": "/contacts/folders/{folderId}/lists"
+      }
+    ]
+  },
+  {
+    "label": "Choose the sort key for lists within a folder",
+    "status": "unresolved",
+    "rationale": "The captured request includes sort_key. The compared public operation accepts creation order direction. The archive lacks a probe linking a visible sorting choice to sort_key, and the live public calls returned one list each.",
+    "page": "https://app.brevo.com/contact/list-listing",
+    "route": "https://contacts-api-v2.brevo.com/lists/get-lists",
+    "method": "GET",
+    "document": "https://help.brevo.com/hc/en-us/articles/5526943347858-Create-folders-and-lists-to-organize-your-contacts",
+    "related_operations": [
+      {
+        "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+        "method": "GET",
+        "path": "/contacts/folders/{folderId}/lists"
+      }
+    ]
+  },
+  {
+    "label": "Read aggregate marketing campaign totals by date range",
+    "status": "gap_in_compared_api",
+    "rationale": "The help article describes choosing dates in Marketing Statistics. The archived date-range probe changed the request query, and the MCP read returned 26 aggregate fields. The compared OpenAPI offers paginated marketing campaigns and transactional email reports. It contains no equivalent endpoint for the aggregate marketing totals by date range.",
+    "page": "https://app.brevo.com/marketing-reports/statistics",
+    "route": "https://marketing-report-statistics.brevo.com/campaigns/statistics",
+    "method": "GET",
+    "document": "https://help.brevo.com/hc/en-us/articles/208828089-Understand-and-export-the-statistics-of-your-email-campaigns",
+    "related_operations": [
+      {
+        "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+        "method": "GET",
+        "path": "/emailCampaigns"
+      },
+      {
+        "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+        "method": "GET",
+        "path": "/smtp/statistics/reports"
+      }
+    ]
+  },
+  {
+    "label": "Identify the business capability behind the campaign calendar route",
+    "status": "unresolved",
+    "rationale": "The archived JSON read was verified through MCP. The route was observed during page load and remains unlinked to a control or a documented product requirement.",
+    "page": "https://app.brevo.com/marketing-reports/statistics",
+    "route": "https://marketing-report-statistics.brevo.com/campaigns/calendar",
+    "method": "GET"
+  },
+  {
+    "label": "List CRM task types",
+    "status": "documented",
+    "rationale": "The authenticated CRM read returned a JSON list of task types. The compared OpenAPI documents a public operation for listing CRM task types.",
+    "page": "https://app.brevo.com/crm/deals",
+    "route": "https://crm-backend-api.brevo.com/crm/backend/tasktypes",
+    "method": "GET",
+    "equivalent_operations": [
+      {
+        "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+        "method": "GET",
+        "path": "/crm/tasktypes"
+      }
+    ]
+  },
+  {
+    "label": "List sign-up forms",
+    "status": "gap_in_compared_api",
+    "rationale": "The Forms page has a Sign-up tab and the archived GET returned a forms collection with totalRecords and pagination parameters. The help article describes accessing sign-up forms in Brevo. The compared OpenAPI contains no operation for listing sign-up forms. The contact lists operation enumerates a different resource.",
+    "page": "https://app.brevo.com/contact/forms-app/subscription",
+    "route": "https://forms-api.brevo.com/forms-api/forms",
+    "document": "https://help.brevo.com/hc/en-us/articles/208771869-Create-a-sign-up-form-in-Brevo",
+    "related_operations": [
+      {
+        "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+        "method": "GET",
+        "path": "/contacts/lists"
+      }
+    ],
+    "method": "GET"
+  },
+  {
+    "label": "List email campaigns",
+    "status": "documented",
+    "rationale": "The Email campaigns page returned a paginated campaigns collection, with an observed status filter. The compared API lists created email campaigns and also supports a status filter. This decision concerns listing campaigns and does not establish parity for every filter or response field.",
+    "page": "https://app.brevo.com/campaigns/listing",
+    "route": "https://email-campaigns-backend.brevo.com/email-campaign/api/campaigns",
+    "document": "https://help.brevo.com/hc/en-us/articles/4413566705298-Create-and-send-an-email-campaign",
+    "equivalent_operations": [
+      {
+        "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+        "method": "GET",
+        "path": "/emailCampaigns"
+      }
+    ],
+    "method": "GET"
+  },
+  {
+    "label": "List contact attributes",
+    "status": "documented",
+    "rationale": "The Contacts page requested contact attributes and returned an attributes collection. The public OpenAPI has a contact attribute listing. The decision covers the base listing. Parity for calculated and special attributes remains unverified.",
+    "page": "https://app.brevo.com/contact/list",
+    "route": "https://contacts-api-v2.brevo.com/v3/app/objects/contact/attributes",
+    "document": "https://help.brevo.com/hc/en-us/articles/10582214160274-About-contact-attributes",
+    "equivalent_operations": [
+      {
+        "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+        "method": "GET",
+        "path": "/contacts/attributes"
+      }
+    ],
+    "method": "GET"
+  },
+  {
+    "label": "List contact segments",
+    "status": "documented",
+    "rationale": "The Contacts page exposes Load a list or a segment and observed a successful GET to the segment listing service. The help center describes contact segments, and the compared specification documents listing segments.",
+    "page": "https://app.brevo.com/contact/list",
+    "route": "https://segments-api.brevo.com/segment/lists",
+    "document": "https://help.brevo.com/hc/en-us/articles/360021703959-About-segments",
+    "equivalent_operations": [
+      {
+        "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+        "method": "GET",
+        "path": "/contacts/segments"
+      }
+    ],
+    "method": "GET"
+  },
+  {
+    "label": "List loyalty programs",
+    "status": "documented",
+    "rationale": "The Loyalty page requested the programs collection and received an items array. The compared API documents a paginated loyalty program listing.",
+    "page": "https://app.brevo.com/loyalty",
+    "route": "https://loyalty-api.brevo.com/loyalty/programs",
+    "document": "https://help.brevo.com/hc/en-us/articles/28562151712146-Create-a-point-based-or-cashback-loyalty-program",
+    "equivalent_operations": [
+      {
+        "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+        "method": "GET",
+        "path": "/loyalty/config/programs"
+      }
+    ],
+    "method": "GET"
+  },
+  {
+    "label": "List folders for campaigns and templates",
+    "status": "unresolved",
+    "rationale": "The help center documents campaign and template folders. The campaign page requested folder layers, but the archived response was HTTP 204 and no probe linked the route to a folder control. The public contacts folder operation covers a separate resource.",
+    "page": "https://app.brevo.com/campaigns/listing",
+    "route": "https://folder-engine.brevo.com/folders/layers",
+    "document": "https://help.brevo.com/hc/en-us/articles/14155432847250-Create-folders-to-organize-your-campaigns-and-templates",
+    "related_operations": [
+      {
+        "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+        "method": "GET",
+        "path": "/contacts/folders"
+      }
+    ],
+    "method": "GET"
+  },
+  {
+    "label": "List tags for email campaigns",
+    "status": "unresolved",
+    "rationale": "The help center describes both classic email campaign tags and tags for campaigns and automations. The campaign page requested tags, but the archived schema has no array item definition or interaction to establish which tag scope the request lists.",
+    "page": "https://app.brevo.com/campaigns/listing",
+    "route": "https://tag-engine.brevo.com/tags",
+    "document": "https://help.brevo.com/hc/en-us/articles/31940539754514-Create-and-use-tags-for-your-campaigns-and-automations",
+    "related_operations": [
+      {
+        "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+        "method": "GET",
+        "path": "/emailCampaigns"
+      }
+    ],
+    "method": "GET"
+  },
+  {
+    "label": "Identify the product action behind CRM pipeline templates",
+    "status": "unresolved",
+    "rationale": "The CRM deals page loaded a templates collection. The public operation lists configured pipelines. The archive lacks an interaction or help article identifying the template chooser served by this response.",
+    "page": "https://app.brevo.com/crm/deals",
+    "route": "https://crm-backend-api.brevo.com/crm/backend/pipeline/pipeline-template",
+    "related_operations": [
+      {
+        "source": "https://api.brevo.com/v3/swagger_definition_v3.yml",
+        "method": "GET",
+        "path": "/crm/pipeline/details/all"
+      }
+    ],
+    "method": "GET"
+  }
+]
